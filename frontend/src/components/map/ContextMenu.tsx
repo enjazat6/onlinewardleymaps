@@ -71,7 +71,7 @@ const ContextMenuItem = styled.button<{$disabled?: boolean; $destructive?: boole
         if (props.$destructive) return '#e53e3e';
         return '#2d3748';
     }};
-    text-align: left;
+    text-align: start;
     transition: all 0.2s ease;
     outline: none;
     opacity: ${props => (props.$disabled ? 0.5 : 1)};
@@ -122,7 +122,7 @@ const IconContainer = styled.div`
  */
 export const ContextMenu: React.FC<ContextMenuProps> = memo(({items, isOpen, onClose, position}) => {
     const menuRef = useRef<HTMLDivElement>(null);
-    const {t} = useI18n();
+    const {t, isRTL} = useI18n();
 
     /**
      * Handle item selection
@@ -219,6 +219,7 @@ export const ContextMenu: React.FC<ContextMenuProps> = memo(({items, isOpen, onC
             ref={menuRef}
             $position={getAdjustedPosition()}
             role="menu"
+            dir={isRTL ? 'rtl' : 'ltr'}
             aria-label={t('map.contextMenu.ariaLabel', 'Context menu')}
             onKeyDown={handleKeyDown}>
             {items.map(item => (

@@ -10,7 +10,7 @@ class MyDocument extends Document {
         const {locale} = this.props;
 
         return (
-            <Html lang={locale || 'en'}>
+            <Html lang={locale || 'en'} dir={locale === 'ar' ? 'rtl' : 'ltr'}>
                 <Head>
                     <meta charSet="utf-8" />
                     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />

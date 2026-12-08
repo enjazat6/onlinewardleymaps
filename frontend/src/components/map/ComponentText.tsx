@@ -456,7 +456,9 @@ const ComponentText: React.FC<ModernComponentTextProps> = ({
                         autoFocus={true}
                         selectAllOnFocus={true}
                         isMultiLine={isMultiLine}
-                        placeholder={'Enter component name...\n(Ctrl+Enter to save)'}
+                        placeholder={originalT('editor.inline.componentPlaceholder', {
+                            defaultValue: 'Enter component name...\n(Ctrl+Enter to save)',
+                        })}
                         validation={{
                             required: true,
                             maxLength: DEFAULT_VALIDATION_OPTIONS.maxLength,

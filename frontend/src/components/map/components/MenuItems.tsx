@@ -78,7 +78,7 @@ export const useMenuItems = ({
                 // PST elements only show Delete option
                 items.push({
                     id: 'delete',
-                    label: 'Delete',
+                    label: t('map.contextMenu.delete', 'Delete'),
                     action: () => menuActions.handleDeleteComponent(currentElement, hideContextMenu),
                     disabled: false,
                     icon: DeleteIcon,
@@ -91,7 +91,7 @@ export const useMenuItems = ({
                 if (availableHandlers.onEditComponent) {
                     items.push({
                         id: 'edit',
-                        label: 'Edit Component',
+                        label: t('map.contextMenu.editComponent', 'Edit Component'),
                         action: () => menuActions.handleEditComponent(currentElement, hideContextMenu),
                         disabled: false,
                         icon: EditIcon,
@@ -103,7 +103,9 @@ export const useMenuItems = ({
                     const hasInertia = properties.inertia;
                     items.push({
                         id: 'toggle-inertia',
-                        label: hasInertia ? 'Remove Inertia' : 'Add Inertia',
+                        label: hasInertia
+                            ? t('map.contextMenu.removeInertia', 'Remove Inertia')
+                            : t('map.contextMenu.addInertia', 'Add Inertia'),
                         action: () => menuActions.handleToggleInertia(currentElement, hideContextMenu),
                         disabled: false,
                         icon: InertiaIcon,
@@ -114,7 +116,7 @@ export const useMenuItems = ({
                 if (availableHandlers.onEvolveComponent && currentElement.type === 'component' && !properties.evolved) {
                     items.push({
                         id: 'evolve',
-                        label: 'Evolve Component',
+                        label: t('map.contextMenu.evolveComponent', 'Evolve Component'),
                         action: () => menuActions.handleEvolveComponent(currentElement, hideContextMenu),
                         disabled: false,
                         icon: EvolveIcon,
@@ -124,7 +126,7 @@ export const useMenuItems = ({
                 // Delete Component - always available for components
                 items.push({
                     id: 'delete',
-                    label: 'Delete Component',
+                    label: t('map.contextMenu.deleteComponent', 'Delete Component'),
                     action: () => menuActions.handleDeleteComponent(currentElement, hideContextMenu),
                     disabled: false,
                     icon: DeleteIcon,
@@ -135,7 +137,7 @@ export const useMenuItems = ({
                 if (availableHandlers.onEditComponent) {
                     items.push({
                         id: 'edit',
-                        label: 'Edit Anchor',
+                        label: t('map.contextMenu.editAnchor', 'Edit Anchor'),
                         action: () => menuActions.handleEditComponent(currentElement, hideContextMenu),
                         disabled: false,
                         icon: EditIcon,
@@ -145,7 +147,7 @@ export const useMenuItems = ({
                 // Delete Anchor - always available for anchors
                 items.push({
                     id: 'delete',
-                    label: 'Delete Anchor',
+                    label: t('map.contextMenu.deleteAnchor', 'Delete Anchor'),
                     action: () => menuActions.handleDeleteComponent(currentElement, hideContextMenu),
                     disabled: false,
                     icon: DeleteIcon,
@@ -156,7 +158,7 @@ export const useMenuItems = ({
                 if (availableHandlers.onDeleteLink) {
                     items.push({
                         id: 'delete-link',
-                        label: 'Delete Link',
+                        label: t('map.contextMenu.deleteLink', 'Delete Link'),
                         action: () => menuActions.handleDeleteLink(currentElement, hideContextMenu),
                         disabled: false,
                         icon: DeleteIcon,
@@ -170,21 +172,21 @@ export const useMenuItems = ({
                 // Style submenu items
                 items.push({
                     id: 'style-plain',
-                    label: `${currentStyle === 'plain' ? '✓ ' : ''}Plain`,
+                    label: `${currentStyle === 'plain' ? '✓ ' : ''}${t('map.contextMenu.mapStyles.plain', 'Plain')}`,
                     action: () => menuActions.handleChangeMapStyle('plain', hideContextMenu),
                     disabled: false,
                 });
 
                 items.push({
                     id: 'style-wardley',
-                    label: `${currentStyle === 'wardley' ? '✓ ' : ''}Wardley`,
+                    label: `${currentStyle === 'wardley' ? '✓ ' : ''}${t('map.contextMenu.mapStyles.wardley', 'Wardley')}`,
                     action: () => menuActions.handleChangeMapStyle('wardley', hideContextMenu),
                     disabled: false,
                 });
 
                 items.push({
                     id: 'style-colour',
-                    label: `${currentStyle === 'colour' ? '✓ ' : ''}Colour`,
+                    label: `${currentStyle === 'colour' ? '✓ ' : ''}${t('map.contextMenu.mapStyles.colour', 'Colour')}`,
                     action: () => menuActions.handleChangeMapStyle('colour', hideContextMenu),
                     disabled: false,
                 });
@@ -200,7 +202,7 @@ export const useMenuItems = ({
                 if (availableHandlers.onSetMapSize) {
                     items.push({
                         id: 'set-size',
-                        label: 'Set Map Size',
+                        label: t('map.contextMenu.setMapSize', 'Set Map Size'),
                         action: () => menuActions.handleSetMapSize(hideContextMenu),
                         disabled: false,
                     });
@@ -209,7 +211,7 @@ export const useMenuItems = ({
                 if (availableHandlers.onEditEvolutionStages) {
                     items.push({
                         id: 'edit-evolution',
-                        label: t('common.contextMenu.editMapAxis', 'Edit Map Axis'),
+                        label: t('map.contextMenu.editMapAxis', 'Edit Map Axis'),
                         action: () => menuActions.handleEditEvolutionStages(hideContextMenu),
                         disabled: false,
                     });
@@ -221,7 +223,7 @@ export const useMenuItems = ({
             if (selectedComponentId !== null && selectedComponentId !== undefined) {
                 items.push({
                     id: 'delete',
-                    label: 'Delete',
+                    label: t('map.contextMenu.delete', 'Delete'),
                     action: () => menuActions.handleDeleteComponent(currentElement, hideContextMenu),
                     disabled: false,
                     icon: DeleteIcon,
@@ -230,5 +232,5 @@ export const useMenuItems = ({
             }
         }
         return items;
-    }, [currentElement, mapText, menuActions, hideContextMenu, availableHandlers, getSelectedComponentId])();
+    }, [currentElement, mapText, menuActions, hideContextMenu, availableHandlers, getSelectedComponentId, t])();
 };

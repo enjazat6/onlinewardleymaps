@@ -83,7 +83,9 @@
             },
             "setMapSize": "Set Map Size",
             "editMapAxis": "Edit Map Axis",
-            "delete": "Delete"
+            "delete": "Delete",
+            "editAnchor": "Edit Anchor",
+            "deleteAnchor": "Delete Anchor"
         },
         "toolbar": {
             "group": "button group",
@@ -150,7 +152,20 @@
         "visibility": {
             "invisible": "Invisible",
             "visible": "Visible"
-        }
+        },
+        "axis": {
+            "valueChain": "Value Chain",
+            "uncharted": "Uncharted",
+            "industrialised": "Industrialised",
+            "genesis": "Genesis",
+            "customBuilt": "Custom Built",
+            "product": "Product",
+            "productNote": "(+rental)",
+            "commodity": "Commodity",
+            "commodityNote": "(+utility)",
+            "evolution": "Evolution"
+        },
+        "untitled": "Untitled Map"
     },
     "components": {
         "component": "Component",
@@ -184,6 +199,9 @@
         "annotationText": "Annotation Text",
         "saveError": "Error saving note: {{error}}"
     },
+    "anchors": {
+        "saveError": "Error saving anchor: {{error}}"
+    },
     "iterations": {
         "iteration": "Iteration",
         "iterations": "Iterations",
@@ -215,7 +233,9 @@
                 "invalidFormat": "Invalid format",
                 "invalidCharacters": "Contains invalid characters",
                 "saveFailed": "Failed to save. Please try again."
-            }
+            },
+            "anchorPlaceholder": "Enter anchor name...\n(Ctrl+Enter to save)",
+            "componentPlaceholder": "Enter component name...\n(Ctrl+Enter to save)"
         },
         "link": {
             "placeholder": "Enter link text...",
@@ -266,7 +286,21 @@
             "add_areas_indicating_which_type_of_working_approach_supports_component_development": "Add areas indicating which type of working approach supports component development",
             "build,_buy,_outsource_components": "Build, buy, outsource components",
             "highlight_a_component_with_a_build,_buy,_or_outsource_method_of_execution": "Highlight a component with a build, buy, or outsource method of execution",
-            "inertia_-_component_likely_to_face_resistance_to_change": "Inertia - component likely to face resistance to change."
+            "inertia_-_component_likely_to_face_resistance_to_change": "Inertia - component likely to face resistance to change.",
+            "link_submap_to_a_component": "Link submap to a component",
+            "add_a_reference_link_to_a_submap": {
+                "_a_component_becomes_a_link_to_another_wardley_map": "Add a reference link to a submap. A component becomes a link to another Wardley Map"
+            },
+            "stages_of_evolution": "Stages of Evolution",
+            "hide_evolution_axis_or_change_stage_labels_(shown_by_default)": "Hide evolution axis or change stage labels (shown by default)",
+            "value_chain_axis": "Value Chain Axis",
+            "hide_the_value_chain_axis_(shown_by_default)": "Hide the value chain axis (shown by default)",
+            "add_notes": "Add notes",
+            "add_text_to_any_part_of_the_map": "Add text to any part of the map",
+            "available_styles": "Available styles",
+            "change_the_look_and_feel_of_a_map": "Change the look and feel of a map",
+            "accelerator/deaccelerator": "Accelerator/Deaccelerator",
+            "an_attempt_to_alter_the_map": "An attempt to alter the map"
         },
         "hideUsage": "Hide Usage",
         "showUsage": "Show Usage"

@@ -163,7 +163,9 @@ export const MapLayout: React.FC<MapLayoutProps> = ({
                 )}
             </Box>
 
-            <Box data-testid="main-content-area" sx={{flexGrow: 1, height: '100%', overflow: 'hidden'}}>
+            {/* The editor and map workspace always stays left-to-right: map coordinates,
+                the split pane and the map text syntax do not change with the language. */}
+            <Box data-testid="main-content-area" dir="ltr" sx={{flexGrow: 1, height: '100%', overflow: 'hidden'}}>
                 {mapOnlyView === false ? (
                     <ResizableSplitPane
                         defaultLeftWidth={33}

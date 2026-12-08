@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 
 // Languages to check
-const languages = ['en', 'es', 'fr', 'de', 'it', 'pt', 'ja', 'zh', 'ko', 'ru'];
+const languages = ['en', 'es', 'fr', 'de', 'it', 'pt', 'ja', 'zh', 'ko', 'ru', 'ar'];
 
 // Check that all language files have the required keys
 const requiredKeys = {

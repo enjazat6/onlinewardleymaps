@@ -3,7 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const languages = ['en', 'es', 'fr', 'de', 'it', 'pt', 'ja', 'zh', 'ko', 'ru'];
+const languages = ['en', 'es', 'fr', 'de', 'it', 'pt', 'ja', 'zh', 'ko', 'ru', 'ar'];
 
 languages.forEach(lang => {
     const filePath = path.join(__dirname, '..', 'public', 'locales', lang, 'common.json');

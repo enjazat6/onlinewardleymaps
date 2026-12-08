@@ -8,6 +8,7 @@ import React, {useEffect, useState} from 'react';
 import {ThemeProvider as StyledComponentsThemeProvider} from 'styled-components';
 import nextI18NextConfig from '../next-i18next.config.js';
 import {FeatureSwitchesProvider} from '../src/components/FeatureSwitchesContext';
+import {DirectionProvider} from '../src/components/DirectionProvider';
 import {I18nProvider} from '../src/components/I18nProvider';
 import Footer from '../src/components/page/Footer';
 import {featureSwitches} from '../src/constants/featureswitches';
@@ -47,18 +48,20 @@ const MyApp: React.FC<AppProps> = ({Component, pageProps}) => {
                 <FeatureSwitchesProvider value={featureSwitches}>
                     <StylesProvider injectFirst>
                         <MaterialUIThemeProvider theme={currentTheme}>
-                            <StyledComponentsThemeProvider theme={currentTheme}>
-                                <CssBaseline />
+                            <DirectionProvider>
+                                <StyledComponentsThemeProvider theme={currentTheme}>
+                                    <CssBaseline />
 
-                                <Component
-                                    {...pageProps}
-                                    toggleTheme={toggleTheme}
-                                    toggleMenu={toggleMenu}
-                                    menuVisible={menuVisible}
-                                    isLightTheme={isLightTheme}
-                                />
-                                <Footer />
-                            </StyledComponentsThemeProvider>
+                                    <Component
+                                        {...pageProps}
+                                        toggleTheme={toggleTheme}
+                                        toggleMenu={toggleMenu}
+                                        menuVisible={menuVisible}
+                                        isLightTheme={isLightTheme}
+                                    />
+                                    <Footer />
+                                </StyledComponentsThemeProvider>
+                            </DirectionProvider>
                         </MaterialUIThemeProvider>
                     </StylesProvider>
                 </FeatureSwitchesProvider>

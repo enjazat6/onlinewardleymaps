@@ -160,7 +160,9 @@ const AnchorText: React.FC<AnchorTextProps> = ({anchor, cx, cy, mapText, mutateM
                         autoFocus={true}
                         selectAllOnFocus={true}
                         isMultiLine={isMultiLine}
-                        placeholder={'Enter anchor name...\n(Ctrl+Enter to save)'}
+                        placeholder={originalT('editor.inline.anchorPlaceholder', {
+                            defaultValue: 'Enter anchor name...\n(Ctrl+Enter to save)',
+                        })}
                         validation={{
                             required: true,
                             maxLength: DEFAULT_VALIDATION_OPTIONS.maxLength,

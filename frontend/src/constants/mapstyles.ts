@@ -6,7 +6,7 @@ const mergeIntoDefault = (style: MapTheme) => Object.assign({}, Plain, style);
 export const Plain: MapTheme = {
     className: 'plain',
     containerBackground: 'white',
-    fontFamily: '"Helvetica Neue",Helvetica,Arial,sans-serif',
+    fontFamily: '"OWM Arabic", "Helvetica Neue",Helvetica,Arial,sans-serif',
     fontSize: '13px',
     stroke: 'black',
     pipelineArrowStroke: 'black',
@@ -122,7 +122,7 @@ export const Plain: MapTheme = {
 
 export const Handwritten = mergeIntoDefault({
     className: 'handwritten',
-    fontFamily: '"Gloria Hallelujah", cursive',
+    fontFamily: '"OWM Arabic", "Gloria Hallelujah", cursive',
     stroke: 'black',
     pipelineArrowStroke: 'black',
     evolutionSeparationStroke: 'black',
@@ -194,7 +194,7 @@ export const Handwritten = mergeIntoDefault({
 
 export const Wardley = mergeIntoDefault({
     className: 'wardley',
-    fontFamily: 'Consolas, Lucida Console, monospace',
+    fontFamily: '"OWM Arabic", Consolas, Lucida Console, monospace',
     stroke: 'black',
     pipelineArrowStroke: 'black',
     evolutionSeparationStroke: '#b8b8b8',
@@ -267,7 +267,7 @@ export const Wardley = mergeIntoDefault({
 export const Dark = mergeIntoDefault({
     className: 'dark',
     containerBackground: '#353347',
-    fontFamily: '"Helvetica Neue",Helvetica,Arial,sans-serif',
+    fontFamily: '"OWM Arabic", "Helvetica Neue",Helvetica,Arial,sans-serif',
     fontSize: '13px',
     stroke: 'white',
     pipelineArrowStroke: 'white',

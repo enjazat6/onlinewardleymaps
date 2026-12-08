@@ -97,7 +97,7 @@ function MapTitle(props: MapTitleProps) {
             style={{
                 cursor: isEditable && onTitleUpdate ? 'pointer' : 'default',
             }}>
-            {mapTitle}
+            {mapTitle === 'Untitled Map' ? t('map.untitled', 'Untitled Map') : mapTitle}
         </text>
     );
 }

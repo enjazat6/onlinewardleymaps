@@ -1,6 +1,7 @@
 import React from 'react';
 import {MapDimensions, Offsets} from '../../../constants/defaults';
 import {MapTheme} from '../../../constants/mapstyles';
+import {useI18n} from '../../../hooks/useI18n';
 
 export interface MaoGridProps {
     mapDimensions: MapDimensions;
@@ -17,6 +18,7 @@ export const MapGrid: React.FunctionComponent<MaoGridProps> = ({
     showValueChainAxis,
     showEvolutionSeparators,
 }) => {
+    const {t} = useI18n();
     return (
         <g
             id="valueChain"
@@ -35,7 +37,7 @@ export const MapGrid: React.FunctionComponent<MaoGridProps> = ({
                         strokeDasharray={mapStyleDefs.strokeDasharray}
                     />
                     <text fill={mapStyleDefs.mapGridTextColor} x={mapDimensions.height - 2} y="-0.4em" textAnchor="end" fontWeight="bold">
-                        Value Chain
+                        {t('map.axis.valueChain', 'Value Chain')}
                     </text>
                 </>
             )}

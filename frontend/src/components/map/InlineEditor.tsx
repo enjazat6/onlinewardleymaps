@@ -586,6 +586,8 @@ const InlineEditor: React.FC<InlineEditorProps> = ({
         onBlur: handleBlur,
         onFocus: handleFocus,
         placeholder,
+        // Follow the direction of the typed text, so Arabic names are typed right-to-left.
+        dir: 'auto',
         'aria-label':
             ariaLabel ||
             t(

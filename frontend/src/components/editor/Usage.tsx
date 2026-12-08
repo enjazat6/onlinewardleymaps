@@ -43,7 +43,7 @@ const UsageDefinition = (props: {
             <Typography variant="h3">{t(`editor.usages.${toUsageKey(props.title)}`, props.title)}</Typography>
             {props.summary.length > 0 ? (
                 <Typography variant="body1">
-                    {t(`editor.usages.${toUsageKey(props.summary)}`, props.summary)}{' '}
+                    <bdi>{t(`editor.usages.${toUsageKey(props.summary)}`, props.summary)}</bdi>{' '}
                 </Typography>
             ) : null}
             <Typography variant="h5">{t('editor.example', 'Example')}</Typography>
@@ -61,7 +61,7 @@ const UsageDefinition = (props: {
 const UsageExample = (props: {addOnClick: (txt: string) => void; example: string}) => (
     <Typography>
         <Link sx={{cursor: 'pointer'}} onClick={() => props.addOnClick(props.example)} className="add clickable">
-            {props.example}
+            <bdi>{props.example}</bdi>
         </Link>
     </Typography>
 );
