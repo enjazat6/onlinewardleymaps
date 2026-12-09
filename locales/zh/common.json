@@ -1,0 +1,441 @@
+{
+    "app": {
+        "title": "沃德利地图",
+        "name": "在线沃德利地图",
+        "description": "在线创建和分享沃德利地图"
+    },
+    "common": {
+        "loading": "加载中...",
+        "error": "错误",
+        "success": "成功",
+        "cancel": "取消",
+        "save": "保存",
+        "new": "新建",
+        "delete": "删除",
+        "edit": "编辑",
+        "add": "添加",
+        "remove": "移除",
+        "yes": "是",
+        "no": "否",
+        "ok": "确定",
+        "back": "返回",
+        "next": "下一步",
+        "close": "关闭",
+        "confirm": "确认",
+        "update": "更新",
+        "rename": "重命名",
+        "closeNotification": "关闭通知"
+    },
+    "navigation": {
+        "home": "首页",
+        "about": "关于",
+        "help": "帮助",
+        "settings": "设置",
+        "language": "语言",
+        "menu": "菜单",
+        "dashboard": "仪表板",
+        "editor": "编辑器",
+        "enableDarkTheme": "启用深色主题",
+        "enableLightTheme": "启用浅色主题"
+    },
+    "header": {
+        "editorMode": "编辑模式",
+        "presentationMode": "演示模式",
+        "exampleMap": "示例地图",
+        "getCloneUrl": "获取克隆URL",
+        "showLineNumbers": "显示行号",
+        "hideLineNumbers": "隐藏行号",
+        "showEvolvedLinks": "显示演变链接",
+        "hideEvolvedLinks": "隐藏演变链接",
+        "usageGuide": "使用指南",
+        "becomePatron": "成为赞助者 ❤️"
+    },
+    "map": {
+        "title": {
+            "placeholder": "Enter map title",
+            "ariaLabel": "Edit map title"
+        },
+        "newMap": "新地图",
+        "saveMap": "保存地图",
+        "loadMap": "加载地图",
+        "exportMap": "导出地图",
+        "shareMap": "分享地图",
+        "cloneMap": "克隆地图",
+        "deleteMap": "删除地图",
+        "mapName": "地图名称",
+        "mapDescription": "地图描述",
+        "toolbar": {
+            "group": "按钮组",
+            "select": "选择",
+            "pan": "平移",
+            "zoomIn": "放大",
+            "zoomOut": "缩小",
+            "fit": "适应",
+            "fullscreen": "全屏",
+            "exitFullscreen": "退出全屏",
+            "pstTypeSelection": "PST类型选择",
+            "wysiwygLabel": "带键盘快捷键的地图组件工具栏",
+            "dragHandle": "拖拽手柄以移动工具栏",
+            "dragTitle": "拖拽以移动工具栏"
+        },
+        "feedback": {
+            "mapStyleChanged": "地图样式已更改为 {{style}}",
+            "mapStyleChangeFailed": "无法更改地图样式",
+            "mapSizeSet": "地图尺寸已设置为 {{width}}x{{height}}",
+            "mapSizeSetFailed": "无法设置地图尺寸",
+            "evolutionStagesUpdated": "演化阶段已更新",
+            "evolutionStagesUpdateFailed": "无法更新演化阶段",
+            "drawing": {
+                "clickAndDragPst": "点击并拖拽以绘制 {{label}} 区域",
+                "selectPstTypeFirst": "请先在下拉菜单中选择 PST 类型",
+                "pstCreated": "{{label}} 区域创建成功。 ({{boxSize}})",
+                "pstCreateFailed": "创建 PST 区域失败。请重试。"
+            },
+            "placement": {
+                "pipelineCreated": "管道 {{componentName}} 已创建，并包含默认组件。",
+                "componentAdded": "组件 {{componentName}} 已成功添加。",
+                "addComponentFailed": "添加组件失败。请重试。"
+            },
+            "method": {
+                "hoverApply": "将鼠标悬停在组件上以应用 {{methodName}} 方法"
+            },
+            "linking": {
+                "hoverClickComponents": "悬停并点击组件以建立连接",
+                "sourceSelected": "已将 {{componentName}} 选为源组件。点击另一个组件以创建连接。",
+                "cannotLinkSelf": "不能将组件连接到自身。请选择其他组件。",
+                "duplicateLink": "{{sourceName}} 与 {{targetName}} 之间的连接已存在。",
+                "cancelled": "连接已取消",
+                "noSourceSelected": "未选择用于连接的源组件",
+                "createdComponentAndLinked": "已创建 {{componentName}}，并从 {{sourceName}} 建立连接",
+                "linkCreated": "连接已创建: {{sourceName}} -> {{targetName}}",
+                "createComponentAndLinkFailed": "创建组件和连接失败。请重试。",
+                "createLinkFailed": "创建连接失败。请重试。",
+                "clickToCancel": "点击取消",
+                "sourceDeleted": "源组件已删除",
+                "targetDeleted": "目标组件已删除",
+                "duplicateLinkShort": "链接已存在"
+            },
+            "pipeline": {
+                "componentAdded": "组件 {{componentName}} 已添加到管道 {{pipelineName}}。",
+                "addFailed": "无法将组件添加到管道 {{pipelineName}}。请重试。"
+            }
+        },
+        "evolution": {
+            "genesis": "创新期",
+            "custom": "定制期",
+            "product": "产品期",
+            "commodity": "商品期"
+        },
+        "visibility": {
+            "invisible": "不可见",
+            "visible": "可见"
+        },
+        "yourMap": "您的地图",
+        "unsaved": "未保存",
+        "saving": "保存中...",
+        "contextMenu": {
+            "title": "上下文菜单",
+            "ariaLabel": "上下文菜单",
+            "editComponent": "Edit Component",
+            "deleteComponent": "Delete Component",
+            "deleteLink": "Delete Link",
+            "addInertia": "Add Inertia",
+            "removeInertia": "Remove Inertia",
+            "evolveComponent": "Evolve Component",
+            "mapStyles": {
+                "plain": "Plain",
+                "wardley": "Wardley",
+                "colour": "Colour"
+            },
+            "setMapSize": "Set Map Size",
+            "editMapAxis": "编辑地图轴",
+            "delete": "Delete"
+        }
+    },
+    "components": {
+        "component": "组件",
+        "components": "组件",
+        "addComponent": "添加组件",
+        "editComponent": "编辑组件",
+        "deleteComponent": "删除组件",
+        "componentName": "组件名称",
+        "maturity": "成熟度",
+        "visibility": "可见度",
+        "inertia": "惯性",
+        "linkComponents": "链接组件",
+        "type": "类型",
+        "text": "文本",
+        "saveError": "保存组件错误：{{error}}"
+    },
+    "links": {
+        "link": "链接",
+        "links": "链接",
+        "addLink": "添加链接",
+        "deleteLink": "删除链接",
+        "linkType": "链接类型",
+        "flow": "流向"
+    },
+    "annotations": {
+        "annotation": "注释",
+        "annotations": "注释",
+        "addAnnotation": "添加注释",
+        "editAnnotation": "编辑注释",
+        "deleteAnnotation": "删除注释",
+        "annotationText": "注释文本",
+        "saveError": "保存笔记错误：{{error}}"
+    },
+    "iterations": {
+        "iteration": "迭代",
+        "iterations": "迭代",
+        "addIteration": "添加迭代",
+        "deleteIteration": "删除迭代",
+        "renameIteration": "重命名迭代",
+        "iterationName": "迭代名稱",
+        "deleteConfirmation": "您確定要刪除迭代 '{{name}}' 嗎？此操作無法撤銷。",
+        "renamePrompt": "為當前迭代輸入新名稱。"
+    },
+    "editor": {
+        "mapText": "地图文本",
+        "preview": "预览",
+        "syntax": "语法",
+        "help": "帮助",
+        "examples": "示例",
+        "usage": "用法",
+        "example": "示例",
+        "usageDescription": "所有可用地图元素的快速参考。您可以通过点击可用链接将示例添加到您的地图中。",
+        "undo": {
+            "title": "撤销",
+            "description": "撤销上一个操作",
+            "tooltip": "点击撤销在地图上执行的最后一个操作"
+        },
+        "redo": {
+            "title": "重做",
+            "description": "重做上一个撤销的操作",
+            "tooltip": "点击重做最后一个被撤销的操作"
+        },
+        "validation": {
+            "error": "验证错误",
+            "lineError": "第 {{line}} 行出错",
+            "componentNotFound": "找不到组件 '{{component}}'",
+            "invalidSyntax": "无效语法",
+            "elementNotFound": "未找到地图元素或语法无效"
+        },
+        "usages": {
+            "to_set_the_title": "设置标题",
+            "to_create_a_component": "创建组件",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]": "组件名称 [可见度（Y轴）, 成熟度（X轴）]",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]_inertia": "组件名称 [可见度（Y轴）, 成熟度（X轴）] 惯性",
+            "to_evolve_a_component": "演变组件",
+            "evole_name_(x_axis)": "演变 名称（X轴）",
+            "to_evolve_a_component_with_new_name": "用新名称演变组件",
+            "evole_name->newname_(x_axis)": "演变 名称->新名称（X轴）",
+            "to_link_components": "链接组件",
+            "to_indicate_flow": "指示流向",
+            "to_create_a_market": "创建市场",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]_(market)": "组件名称 [可见度（Y轴）, 成熟度（X轴）]（市场）",
+            "to_set_component_as_pipeline:": "将组件设置为管道：",
+            "pipeline_component_name_[x_axis_(start),_x_axis_(end)]": "管道 组件名称 [X轴（开始）, X轴（结束）]",
+            "to_indicate_flow_-_past_components_only": "指示流向 - 仅过去的组件",
+            "to_indicate_flow_-_future_components_only": "指示流向 - 仅未来的组件",
+            "to_indicate_flow_-_with_label": "指示流向 - 带标签",
+            "pioneers,_settlers,_townplanners_area": "先驱者，定居者，城镇规划者区域",
+            "add_areas_indicating_which_type_of_working_approach_supports_component_development": "添加区域指示哪种工作方式支持组件开发",
+            "build,_buy,_outsource_components": "构建、购买、外包组件",
+            "highlight_a_component_with_a_build,_buy,_or_outsource_method_of_execution": "突出显示具有构建、购买或外包执行方法的组件",
+            "inertia_-_component_likely_to_face_resistance_to_change": "惯性 - 组件可能面临变更阻力。"
+        },
+        "hideUsage": "隐藏用法",
+        "showUsage": "显示用法",
+        "inline": {
+            "ariaLabel": {
+                "multiLine": "多行文本编辑器",
+                "singleLine": "文本编辑器"
+            },
+            "validation": {
+                "required": "此字段是必填的",
+                "minLength": "最小长度为{{count}}个字符",
+                "maxLength": "最大长度为{{count}}个字符",
+                "invalidFormat": "格式无效",
+                "invalidCharacters": "包含无效字符",
+                "saveFailed": "保存失败。请重试。"
+            }
+        },
+        "link": {
+            "placeholder": "输入链接文本...",
+            "ariaDescription": "输入在链接上显示的文本。不能包含换行符或分号。",
+            "validation": {
+                "noLineBreaks": "链接文本不能包含换行符",
+                "noSemicolons": "链接文本不能包含分号",
+                "updateFailed": "更新链接文本失败",
+                "unexpectedError": "发生了意外错误"
+            }
+        }
+    },
+    "theme": {
+        "light": "浅色主题",
+        "dark": "深色主题",
+        "toggleTheme": "切换主题"
+    },
+    "sharing": {
+        "shareMap": "分享地图",
+        "shareUrl": "分享URL",
+        "copyUrl": "复制URL",
+        "urlCopied": "URL已复制到剪贴板",
+        "publicMap": "公开地图",
+        "privateMap": "私人地图",
+        "cloneUrl": "克隆URL",
+        "cloneDescription": "您可以与他人分享此URL，使他们能够使用此地图作为初始状态创建新地图。",
+        "url": "URL",
+        "copy": "复制"
+    },
+    "export": {
+        "exportAs": "导出为",
+        "png": "PNG图片",
+        "mermaid": "导出为 Mermaid",
+        "copyMermaid": "复制为 Mermaid",
+        "svg": "SVG图片",
+        "pdf": "PDF文档",
+        "json": "JSON数据",
+        "text": "文本格式"
+    },
+    "import": {
+        "importAs": "导入",
+        "fromMermaid": "从 Mermaid 导入",
+        "mermaidTitle": "导入 Mermaid Wardley 地图",
+        "mermaidDescription": "在此粘贴 Mermaid Wardley 语法。地图将被转换为原生 OWM DSL，并替换当前的地图文本。",
+        "mermaidPlaceholder": "wardley-beta\ntitle 我的地图\ncomponent User [0.95, 0.95]\ncomponent API [0.6, 0.7]",
+        "importMermaid": "导入 Mermaid"
+    },
+    "transfer": {
+        "label": "导入/导出"
+    },
+    "footer": {
+        "github": "GitHub仓库",
+        "community": "加入社区",
+        "documentation": "文档",
+        "support": "支持",
+        "downloadExtension": "Download Visual Studio Code Extension",
+        "wardleyMapping": "沃德利映射由西蒙·沃德利提供，CC BY-SA 4.0。了解更多，请参阅",
+        "wardleyMappingLink": "书籍",
+        "createdBy": "创建者",
+        "patreonAlt": "成为赞助者"
+    },
+    "dialogs": {
+        "deleteConfirmation": "此操作无法撤消。",
+        "unsavedChanges": "您有未保存的更改。是否要保存？",
+        "invalidInput": "请输入有效内容。",
+        "networkError": "网络错误。请重试。",
+        "saveError": "保存错误。请重试。",
+        "loadError": "加载错误。请重试。",
+        "areYouSure": "Are you sure?",
+        "setMapSize": "设置地图大小",
+        "mapSizeDescription": "为您的地图画布设置尺寸。数值必须在100到5000像素之间。",
+        "width": "宽度",
+        "height": "高度",
+        "editMapAxis": "编辑地图轴",
+        "mapAxisDescription": "自定义进化阶段标签，并控制进化轴和价值链轴是否在地图上显示。",
+        "showEvolutionAxis": "显示进化轴",
+        "showValueChainAxis": "显示价值链轴",
+        "stage1": "阶段1（起源）",
+        "stage2": "阶段2（定制构建）",
+        "stage3": "阶段3（产品）",
+        "stage4": "阶段4（商品）",
+        "validation": {
+            "required": "{{field}}是必填的",
+            "invalidNumber": "{{field}}必须是有效数字",
+            "wholeNumber": "{{field}}必须是整数",
+            "tooSmall": "{{field}}必须至少为{{min}}",
+            "tooLarge": "{{field}}不能超过{{max}}",
+            "stageRequired": "阶段{{number}}名称是必填的",
+            "stageTooLong": "阶段{{number}}名称必须在50个字符或更少"
+        }
+    },
+    "undoRedo": {
+        "error": {
+            "title": "撤销/重做错误",
+            "description": "撤销/重做系统发生错误。应用程序将继续工作，但撤销/重做功能可能会受限。",
+            "detailsLabel": "错误详情"
+        }
+    },
+    "wysiwyg": {
+        "tooltips": {
+            "component": "组件 (C)",
+            "inertia": "惯性 (I)",
+            "market": "市场 (M)",
+            "ecosystem": "生态系统 (E)",
+            "buildMethod": "构建方法 (B)",
+            "buyMethod": "购买方法 (U)",
+            "outsourceMethod": "外包方法 (O)",
+            "note": "笔记 (N)",
+            "pipeline": "流水线 (P)",
+            "anchor": "锚点 (A)",
+            "link": "连接组件 (L)",
+            "pst": "PST盒子 (T)"
+        },
+        "pst": {
+            "pioneers": "先锋者",
+            "settlers": "定居者",
+            "townPlanners": "城镇规划师"
+        },
+        "undo": {
+            "noActions": "没有可撤销的操作",
+            "withAction": "撤销：{{action}}"
+        },
+        "redo": {
+            "noActions": "没有可重做的操作",
+            "withAction": "重做：{{action}}"
+        },
+        "instructions": {
+            "keyboardShortcuts": "使用键盘快捷键快速选择工具：C代表组件，L代表链接，N代表笔记，P代表流水线，A代表锚点，M代表方法，T代表PST。按Escape取消选择。"
+        }
+    },
+    "updates": {
+        "title": "What's New 🎉",
+        "latestAvailable": "你当前使用的是版本 {{version}}。",
+        "placeholder": "我们将在此处尽快添加详细的更新说明。",
+        "dismiss": "知道了",
+        "june2026": {
+            "title": "2026 年 6 月更新亮点：",
+            "items": {
+                "1": "修复了撤销/重做与实际地图状态不同步并导致异常行为的问题。",
+                "2": "修复了演示模式下工具栏无法正确定位到吸附区域的问题。",
+                "3": "已将关键依赖更新到最新的大版本。"
+            }
+        },
+        "may2026": {
+            "title": "2026 年 5 月更新亮点：",
+            "items": {
+                "1": "PR #309 新增了地图坐标轴控制，用于控制演化轴和值链轴的可见性，并支持在 DSL 中隐藏任一坐标轴。",
+                "2": "`evolution --hide` 现在支持内联自定义阶段标签和空阶段，`valuechain --hide` 也支持尾随上下文。",
+                "3": "画布右键编辑器已扩展，并从“Edit Evolution Stages”更名为“Edit Map Axis”，同时增加了两个坐标轴的开关。",
+                "4": "链接功能现在支持流水线子组件，包括子组件之间的链接，并修正了渲染和预览对齐问题。",
+                "5": "现在可以从导出菜单中使用“导出为 Mermaid”和“复制为 Mermaid”。",
+                "6": "现在也可以从菜单中使用“从 Mermaid 导入”，将 Mermaid Wardley 语法转换回 OWM 地图文本（#318）。"
+            }
+        },
+        "feb2026": {
+            "title": "February 2026 update highlights:",
+            "items": {
+                "1": "Added full WYSIWYG editing for major map elements.",
+                "2": "Expanded keyboard shortcuts, including improved linking with L.",
+                "3": "Right-click actions for delete, inertia add/remove, evolve, and map settings.",
+                "4": "Select links and press Delete/Backspace, or right-click links to delete.",
+                "5": "Hovering components now highlights Flow of Value lines in blue.",
+                "6": "Inline editing upgraded: double-click or Enter, save with Ctrl+Enter or OK, cancel with X.",
+                "7": "Multi-line component names and notes are now fully supported (#127).",
+                "8": "Toolbar improvements: dock support, hide/show toggle, and better preview positioning.",
+                "9": "Map title, anchors, annotations, and link context text support inline editing.",
+                "10": "Cross-browser fixes for Safari and Chrome inline editor behavior.",
+                "11": "Market and Ecosystem linking pulse indicator sizing improved.",
+                "12": "Link relationship syntax highlighting now supports slash names (#176).",
+                "13": "General bug fixes and stability improvements across editing, linking, and toolbar interactions.",
+                "14": "Fixed annotation number centering for large values in annotation circles (#129).",
+                "15": "Fixed map title inline edit save/cancel controls being partially hidden by the canvas in Chrome (#272)."
+            },
+            "releaseLabel": "February 2026 release",
+            "contact": "Reach out on linkedin.com/in/skels or on github.com/damonsk/onlinewardleymaps",
+            "contactPrefix": "Reach out on",
+            "contactOr": "or on"
+        }
+    }
+}

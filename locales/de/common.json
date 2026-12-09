@@ -1,0 +1,441 @@
+{
+    "app": {
+        "title": "Wardley-Karten",
+        "name": "Online Wardley-Karten",
+        "description": "Erstellen und teilen Sie Wardley Maps online"
+    },
+    "common": {
+        "loading": "Wird geladen...",
+        "error": "Fehler",
+        "success": "Erfolg",
+        "cancel": "Abbrechen",
+        "save": "Speichern",
+        "delete": "Löschen",
+        "edit": "Bearbeiten",
+        "add": "Hinzufügen",
+        "remove": "Entfernen",
+        "yes": "Ja",
+        "no": "Nein",
+        "ok": "In Ordnung",
+        "back": "Zurück",
+        "next": "Weiter",
+        "close": "Schließen",
+        "confirm": "Bestätigen",
+        "update": "Aktualisieren",
+        "rename": "Umbenennen",
+        "new": "Neu",
+        "closeNotification": "Benachrichtigung schließen"
+    },
+    "navigation": {
+        "home": "Startseite",
+        "about": "Über",
+        "help": "Hilfe",
+        "settings": "Einstellungen",
+        "language": "Sprache",
+        "menu": "Menü",
+        "dashboard": "Dashboard",
+        "editor": "Editor",
+        "enableDarkTheme": "Dunkles Theme aktivieren",
+        "enableLightTheme": "Helles Theme aktivieren"
+    },
+    "header": {
+        "editorMode": "Editor-Modus",
+        "presentationMode": "Präsentations-Modus",
+        "exampleMap": "Beispielkarte",
+        "getCloneUrl": "Klon-URL abrufen",
+        "showLineNumbers": "Zeilennummern anzeigen",
+        "hideLineNumbers": "Zeilennummern ausblenden",
+        "showEvolvedLinks": "Entwickelte Verbindungen anzeigen",
+        "hideEvolvedLinks": "Entwickelte Verbindungen ausblenden",
+        "usageGuide": "Benutzerhandbuch",
+        "becomePatron": "Werden Sie Patron ❤️"
+    },
+    "map": {
+        "title": {
+            "placeholder": "Kartentitel eingeben",
+            "ariaLabel": "Kartentitel bearbeiten"
+        },
+        "newMap": "Neue Karte",
+        "saveMap": "Karte Speichern",
+        "loadMap": "Karte Laden",
+        "exportMap": "Karte Exportieren",
+        "shareMap": "Karte Teilen",
+        "cloneMap": "Karte Klonen",
+        "deleteMap": "Karte Löschen",
+        "mapName": "Kartenname",
+        "mapDescription": "Kartenbeschreibung",
+        "toolbar": {
+            "group": "Schaltflächengruppe",
+            "select": "Auswählen",
+            "pan": "Verschieben",
+            "zoomIn": "Vergrößern",
+            "zoomOut": "Verkleinern",
+            "fit": "Anpassen",
+            "fullscreen": "Vollbild",
+            "exitFullscreen": "Vollbild beenden",
+            "pstTypeSelection": "PST-Typ-Auswahl",
+            "wysiwygLabel": "Kartenkomponenten-Symbolleiste mit Tastaturkürzeln",
+            "dragHandle": "Ziehgriff zum Verschieben der Symbolleiste",
+            "dragTitle": "Ziehen zum Verschieben der Symbolleiste"
+        },
+        "feedback": {
+            "mapStyleChanged": "Kartenstil zu {{style}} geändert",
+            "mapStyleChangeFailed": "Kartenstil konnte nicht geändert werden",
+            "mapSizeSet": "Kartengröße auf {{width}}x{{height}} gesetzt",
+            "mapSizeSetFailed": "Kartengröße konnte nicht gesetzt werden",
+            "evolutionStagesUpdated": "Evolutionsstufen aktualisiert",
+            "evolutionStagesUpdateFailed": "Evolutionsstufen konnten nicht aktualisiert werden",
+            "drawing": {
+                "clickAndDragPst": "Klicken und ziehen, um ein {{label}}-Feld zu zeichnen",
+                "selectPstTypeFirst": "Bitte zuerst einen PST-Typ im Dropdown auswählen",
+                "pstCreated": "{{label}}-Feld erfolgreich erstellt! ({{boxSize}})",
+                "pstCreateFailed": "PST-Feld konnte nicht erstellt werden. Bitte erneut versuchen."
+            },
+            "placement": {
+                "pipelineCreated": "Pipeline {{componentName}} mit Standardkomponenten erstellt!",
+                "componentAdded": "Komponente {{componentName}} erfolgreich hinzugefügt!",
+                "addComponentFailed": "Komponente konnte nicht hinzugefügt werden. Bitte erneut versuchen."
+            },
+            "method": {
+                "hoverApply": "Über Komponenten fahren, um die Methode {{methodName}} anzuwenden"
+            },
+            "linking": {
+                "hoverClickComponents": "Komponenten überfahren und anklicken, um zu verknüpfen",
+                "sourceSelected": "{{componentName}} als Quelle gewählt. Klicken Sie auf eine weitere Komponente, um einen Link zu erstellen.",
+                "cannotLinkSelf": "Eine Komponente kann nicht mit sich selbst verknüpft werden. Wählen Sie eine andere Komponente.",
+                "duplicateLink": "Ein Link zwischen {{sourceName}} und {{targetName}} existiert bereits.",
+                "cancelled": "Verknüpfung abgebrochen",
+                "noSourceSelected": "Keine Quellkomponente für die Verknüpfung ausgewählt",
+                "createdComponentAndLinked": "{{componentName}} erstellt und von {{sourceName}} verknüpft",
+                "linkCreated": "Link erstellt: {{sourceName}} -> {{targetName}}",
+                "createComponentAndLinkFailed": "Komponente und Link konnten nicht erstellt werden. Bitte erneut versuchen.",
+                "createLinkFailed": "Link konnte nicht erstellt werden. Bitte erneut versuchen.",
+                "clickToCancel": "Zum Abbrechen klicken",
+                "sourceDeleted": "Quellkomponente gelöscht",
+                "targetDeleted": "Zielkomponente gelöscht",
+                "duplicateLinkShort": "Link existiert bereits"
+            },
+            "pipeline": {
+                "componentAdded": "Komponente {{componentName}} zur Pipeline {{pipelineName}} hinzugefügt!",
+                "addFailed": "Komponente konnte nicht zur Pipeline {{pipelineName}} hinzugefügt werden. Bitte erneut versuchen."
+            }
+        },
+        "evolution": {
+            "genesis": "Entstehung",
+            "custom": "Angepasst",
+            "product": "Produkt",
+            "commodity": "Standardware"
+        },
+        "visibility": {
+            "invisible": "Unsichtbar",
+            "visible": "Sichtbar"
+        },
+        "yourMap": "Ihre Karte",
+        "unsaved": "nicht gespeichert",
+        "saving": "speichern...",
+        "contextMenu": {
+            "title": "Kontextmenü",
+            "ariaLabel": "Kontextmenü",
+            "editComponent": "Edit Component",
+            "deleteComponent": "Delete Component",
+            "deleteLink": "Delete Link",
+            "addInertia": "Add Inertia",
+            "removeInertia": "Remove Inertia",
+            "evolveComponent": "Evolve Component",
+            "mapStyles": {
+                "plain": "Plain",
+                "wardley": "Wardley",
+                "colour": "Colour"
+            },
+            "setMapSize": "Set Map Size",
+            "editMapAxis": "Kartenachsen bearbeiten",
+            "delete": "Delete"
+        }
+    },
+    "components": {
+        "component": "Komponente",
+        "components": "Komponenten",
+        "addComponent": "Komponente Hinzufügen",
+        "editComponent": "Komponente Bearbeiten",
+        "deleteComponent": "Komponente Löschen",
+        "componentName": "Komponentenname",
+        "maturity": "Reife",
+        "visibility": "Sichtbarkeit",
+        "inertia": "Trägheit",
+        "linkComponents": "Komponenten Verbinden",
+        "type": "Typ",
+        "text": "Textinhalt",
+        "saveError": "Fehler beim Speichern der Komponente: {{error}}"
+    },
+    "links": {
+        "link": "Verbindung",
+        "links": "Verbindungen",
+        "addLink": "Verbindung Hinzufügen",
+        "deleteLink": "Verbindung Löschen",
+        "linkType": "Verbindungstyp",
+        "flow": "Fluss"
+    },
+    "annotations": {
+        "annotation": "Anmerkung",
+        "annotations": "Anmerkungen",
+        "addAnnotation": "Anmerkung Hinzufügen",
+        "editAnnotation": "Anmerkung Bearbeiten",
+        "deleteAnnotation": "Anmerkung Löschen",
+        "annotationText": "Anmerkungstext",
+        "saveError": "Fehler beim Speichern der Notiz: {{error}}"
+    },
+    "iterations": {
+        "iteration": "Version",
+        "iterations": "Iterationen",
+        "addIteration": "Iteration Hinzufügen",
+        "deleteIteration": "Iteration Löschen",
+        "renameIteration": "Iteration Umbenennen",
+        "iterationName": "Iterationsname",
+        "deleteConfirmation": "Sind Sie sicher, dass Sie die Iteration '{{name}}' löschen möchten? Dies kann nicht rückgängig gemacht werden.",
+        "renamePrompt": "Geben Sie einen neuen Namen für die aktuelle Iteration ein."
+    },
+    "editor": {
+        "mapText": "Kartentext",
+        "preview": "Vorschau",
+        "syntax": "Schreibweise",
+        "help": "Hilfe",
+        "examples": "Beispiele",
+        "usage": "Verwendung",
+        "example": "Beispiel",
+        "usageDescription": "Schnellreferenz aller verfügbaren Kartenelemente. Sie können ein Beispiel zu Ihrer Karte hinzufügen, indem Sie auf die verfügbaren Links klicken.",
+        "undo": {
+            "title": "Rückgängig",
+            "description": "Letzte Aktion rückgängig machen",
+            "tooltip": "Klicken Sie, um die letzte auf der Karte durchgeführte Aktion rückgängig zu machen"
+        },
+        "redo": {
+            "title": "Wiederholen",
+            "description": "Letzte rückgängig gemachte Aktion wiederholen",
+            "tooltip": "Klicken Sie, um die letzte rückgängig gemachte Aktion zu wiederholen"
+        },
+        "validation": {
+            "error": "Validierungsfehler",
+            "lineError": "Fehler in Zeile {{line}}",
+            "componentNotFound": "Komponente '{{component}}' nicht gefunden",
+            "invalidSyntax": "Ungültige Syntax",
+            "elementNotFound": "Kartenelement nicht gefunden oder ungültige Syntax"
+        },
+        "inline": {
+            "ariaLabel": {
+                "multiLine": "Mehrzeiliger Texteditor",
+                "singleLine": "Texteditor"
+            },
+            "validation": {
+                "required": "Dieses Feld ist erforderlich",
+                "minLength": "Mindestlänge ist {{count}} Zeichen",
+                "maxLength": "Maximale Länge ist {{count}} Zeichen",
+                "invalidFormat": "Ungültiges Format",
+                "invalidCharacters": "Enthält ungültige Zeichen",
+                "saveFailed": "Speichern fehlgeschlagen. Bitte versuchen Sie es erneut."
+            }
+        },
+        "link": {
+            "placeholder": "Link-Text eingeben...",
+            "ariaDescription": "Geben Sie den Text ein, der auf dem Link angezeigt werden soll. Darf keine Zeilenumbrüche oder Semikolons enthalten.",
+            "validation": {
+                "noLineBreaks": "Link-Text darf keine Zeilenumbrüche enthalten",
+                "noSemicolons": "Link-Text darf keine Semikolons enthalten",
+                "updateFailed": "Aktualisierung des Link-Textes fehlgeschlagen",
+                "unexpectedError": "Ein unerwarteter Fehler ist aufgetreten"
+            }
+        },
+        "usages": {
+            "to_set_the_title": "Um den Titel festzulegen",
+            "to_create_a_component": "Um eine Komponente zu erstellen",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]": "Komponente Name [Sichtbarkeit (Y-Achse), Reife (X-Achse)]",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]_inertia": "Komponente Name [Sichtbarkeit (Y-Achse), Reife (X-Achse)] Trägheit",
+            "to_evolve_a_component": "Um eine Komponente weiterzuentwickeln",
+            "evole_name_(x_axis)": "entwickeln Name (X-Achse)",
+            "to_evolve_a_component_with_new_name": "Um eine Komponente mit neuem Namen weiterzuentwickeln",
+            "evole_name->newname_(x_axis)": "entwickeln Name->NeuerName (X-Achse)",
+            "to_link_components": "Um Komponenten zu verbinden",
+            "to_indicate_flow": "Um Fluss anzuzeigen",
+            "to_create_a_market": "Um einen Markt zu erstellen",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]_(market)": "Komponente Name [Sichtbarkeit (Y-Achse), Reife (X-Achse)] (Markt)",
+            "to_set_component_as_pipeline:": "Um eine Komponente als Pipeline festzulegen:",
+            "pipeline_component_name_[x_axis_(start),_x_axis_(end)]": "Pipeline Komponentenname [X-Achse (Start), X-Achse (Ende)]",
+            "to_indicate_flow_-_past_components_only": "Um Fluss anzuzeigen - nur vergangene Komponenten",
+            "to_indicate_flow_-_future_components_only": "Um Fluss anzuzeigen - nur zukünftige Komponenten",
+            "to_indicate_flow_-_with_label": "Um Fluss anzuzeigen - mit Beschriftung",
+            "pioneers,_settlers,_townplanners_area": "Pioniere, Siedler, Stadtplaner Bereich",
+            "add_areas_indicating_which_type_of_working_approach_supports_component_development": "Bereiche hinzufügen, die angeben, welche Art von Arbeitsansatz die Komponentenentwicklung unterstützt",
+            "build,_buy,_outsource_components": "Komponenten bauen, kaufen, auslagern",
+            "highlight_a_component_with_a_build,_buy,_or_outsource_method_of_execution": "Eine Komponente mit einer Methode zur Ausführung durch Bauen, Kaufen oder Auslagern hervorheben",
+            "inertia_-_component_likely_to_face_resistance_to_change": "Trägheit - Komponente, die wahrscheinlich auf Widerstand gegen Veränderungen stoßen wird."
+        },
+        "hideUsage": "Verwendung Ausblenden",
+        "showUsage": "Verwendung Anzeigen"
+    },
+    "theme": {
+        "light": "Helles Design",
+        "dark": "Dunkles Design",
+        "toggleTheme": "Design Wechseln"
+    },
+    "sharing": {
+        "shareMap": "Karte Teilen",
+        "shareUrl": "Share-URL",
+        "copyUrl": "URL Kopieren",
+        "urlCopied": "URL in Zwischenablage kopiert",
+        "publicMap": "Öffentliche Karte",
+        "privateMap": "Private Karte",
+        "cloneUrl": "Klon-URL",
+        "cloneDescription": "Sie können diese URL mit anderen teilen, damit diese eine neue Karte erstellen können, indem sie diese Karte als Ausgangszustand verwenden.",
+        "url": "Webadresse",
+        "copy": "Kopieren"
+    },
+    "export": {
+        "exportAs": "Exportieren als",
+        "png": "PNG-Bild",
+        "mermaid": "Als Mermaid exportieren",
+        "copyMermaid": "Als Mermaid kopieren",
+        "svg": "SVG-Bild",
+        "pdf": "PDF-Dokument",
+        "json": "JSON-Daten",
+        "text": "Textformat"
+    },
+    "import": {
+        "importAs": "Importieren",
+        "fromMermaid": "Aus Mermaid importieren",
+        "mermaidTitle": "Mermaid-Wardley-Karte importieren",
+        "mermaidDescription": "Fügen Sie hier Mermaid-Wardley-Syntax ein. Die Karte wird in natives OWM-DSL umgewandelt und ersetzt den aktuellen Kartentext.",
+        "mermaidPlaceholder": "wardley-beta\ntitle Meine Karte\ncomponent Nutzer [0.95, 0.95]\ncomponent API [0.6, 0.7]",
+        "importMermaid": "Mermaid importieren"
+    },
+    "transfer": {
+        "label": "Import/Export"
+    },
+    "footer": {
+        "downloadExtension": "Visual Studio Code Extension Herunterladen",
+        "github": "GitHub-Repository",
+        "wardleyMapping": "Wardley Mapping mit freundlicher Genehmigung von Simon Wardley, CC BY-SA 4.0. Um mehr zu erfahren, siehe",
+        "wardleyMappingLink": "das Buch",
+        "community": "Der Gemeinschaft Beitreten",
+        "documentation": "Dokumentation",
+        "support": "Unterstützung",
+        "createdBy": "Erstellt von",
+        "patreonAlt": "Werden Sie Patron"
+    },
+    "dialogs": {
+        "areYouSure": "Sind Sie sicher?",
+        "deleteConfirmation": "Diese Aktion kann nicht rückgängig gemacht werden.",
+        "unsavedChanges": "Sie haben ungespeicherte Änderungen. Möchten Sie sie speichern?",
+        "invalidInput": "Bitte geben Sie eine gültige Eingabe ein.",
+        "networkError": "Netzwerkfehler. Bitte versuchen Sie es erneut.",
+        "saveError": "Fehler beim Speichern. Bitte versuchen Sie es erneut.",
+        "loadError": "Fehler beim Laden. Bitte versuchen Sie es erneut.",
+        "setMapSize": "Kartengröße festlegen",
+        "mapSizeDescription": "Legen Sie die Abmessungen für Ihre Kartenleinwand fest. Werte müssen zwischen 100 und 5000 Pixel liegen.",
+        "width": "Breite",
+        "height": "Höhe",
+        "editMapAxis": "Kartenachsen bearbeiten",
+        "mapAxisDescription": "Passen Sie die Beschriftungen der Evolutionsstufen an und steuern Sie, ob die Evolutions- und Wertschöpfungsachsen auf Ihrer Karte sichtbar sind.",
+        "showEvolutionAxis": "Evolutionsachse anzeigen",
+        "showValueChainAxis": "Wertschöpfungsachse anzeigen",
+        "stage1": "Stufe 1 (Entstehung)",
+        "stage2": "Stufe 2 (Angepasst)",
+        "stage3": "Stufe 3 (Produkt)",
+        "stage4": "Stufe 4 (Standardware)",
+        "validation": {
+            "required": "{{field}} ist erforderlich",
+            "invalidNumber": "{{field}} muss eine gültige Zahl sein",
+            "wholeNumber": "{{field}} muss eine ganze Zahl sein",
+            "tooSmall": "{{field}} muss mindestens {{min}} sein",
+            "tooLarge": "{{field}} darf höchstens {{max}} sein",
+            "stageRequired": "Name für Stufe {{number}} ist erforderlich",
+            "stageTooLong": "Name für Stufe {{number}} darf höchstens 50 Zeichen lang sein"
+        }
+    },
+    "undoRedo": {
+        "error": {
+            "title": "Rückgängig/Wiederholen Fehler",
+            "description": "Ein Fehler ist im Rückgängig/Wiederholen-System aufgetreten. Die Anwendung funktioniert weiterhin, aber die Rückgängig/Wiederholen-Funktionalität könnte eingeschränkt sein.",
+            "detailsLabel": "Fehlerdetails"
+        }
+    },
+    "wysiwyg": {
+        "tooltips": {
+            "component": "Komponente (C)",
+            "inertia": "Trägheit (I)",
+            "market": "Markt (M)",
+            "ecosystem": "Ökosystem (E)",
+            "buildMethod": "Bau-Methode (B)",
+            "buyMethod": "Kauf-Methode (U)",
+            "outsourceMethod": "Outsourcing-Methode (O)",
+            "note": "Notiz (N)",
+            "pipeline": "Pipeline (P)",
+            "anchor": "Anker (A)",
+            "link": "Komponenten Verknüpfen (L)",
+            "pst": "PST-Boxen (T)"
+        },
+        "pst": {
+            "pioneers": "Pioniere",
+            "settlers": "Siedler",
+            "townPlanners": "Stadtplaner"
+        },
+        "undo": {
+            "noActions": "Keine Aktionen zum Rückgängigmachen",
+            "withAction": "Rückgängig: {{action}}"
+        },
+        "redo": {
+            "noActions": "Keine Aktionen zum Wiederholen",
+            "withAction": "Wiederholen: {{action}}"
+        },
+        "instructions": {
+            "keyboardShortcuts": "Verwenden Sie Tastaturkürzel zur schnellen Werkzeugauswahl: C für Komponente, L für Verknüpfung, N für Notiz, P für Pipeline, A für Anker, M für Methode, T für PST. Drücken Sie Escape zum Abwählen."
+        }
+    },
+    "updates": {
+        "title": "What's New 🎉",
+        "latestAvailable": "Sie verwenden jetzt Version {{version}}.",
+        "placeholder": "Wir werden hier bald detaillierte Versionshinweise hinzufügen.",
+        "dismiss": "Verstanden",
+        "june2026": {
+            "title": "Highlights des Updates vom Juni 2026:",
+            "items": {
+                "1": "Es wurde ein Fehler behoben, durch den Undo/Redo nicht mehr mit dem tatsächlichen Kartenstatus synchron war und unerwartetes Verhalten verursachte.",
+                "2": "Es wurde ein Fehler behoben, durch den die Toolbar im Präsentationsmodus im Snap-Bereich nicht korrekt positioniert wurde.",
+                "3": "Wichtige Abhängigkeiten wurden auf die neuesten Hauptversionen aktualisiert."
+            }
+        },
+        "may2026": {
+            "title": "Highlights des Updates vom Mai 2026:",
+            "items": {
+                "1": "PR #309 ergänzt Steuerelemente für die Kartenachsen zur Sichtbarkeit von Evolution und Wertschöpfungskette, einschließlich der Möglichkeit, beide Achsen in der DSL auszublenden.",
+                "2": "`evolution --hide` unterstützt jetzt benutzerdefinierte Inline-Stufenbezeichnungen und leere Stufen, und `valuechain --hide` akzeptiert nachgestellten Kontext.",
+                "3": "Der Rechtsklick-Editor auf der Zeichenfläche wurde erweitert und von „Edit Evolution Stages“ in „Edit Map Axis“ umbenannt, mit Schaltern für beide Achsen.",
+                "4": "Verknüpfungen unterstützen jetzt Pipeline-Kindkomponenten, einschließlich Links zwischen Kindkomponenten, mit korrigierter Darstellung und Vorschauausrichtung.",
+                "5": "„Als Mermaid exportieren“ und „Als Mermaid kopieren“ sind jetzt im Exportmenü verfügbar.",
+                "6": "„Aus Mermaid importieren“ ist jetzt im Menü verfügbar und wandelt Mermaid-Wardley-Syntax zurück in OWM-Kartentext um (#318)."
+            }
+        },
+        "feb2026": {
+            "title": "February 2026 update highlights:",
+            "items": {
+                "1": "Added full WYSIWYG editing for major map elements.",
+                "2": "Expanded keyboard shortcuts, including improved linking with L.",
+                "3": "Right-click actions for delete, inertia add/remove, evolve, and map settings.",
+                "4": "Select links and press Delete/Backspace, or right-click links to delete.",
+                "5": "Hovering components now highlights Flow of Value lines in blue.",
+                "6": "Inline editing upgraded: double-click or Enter, save with Ctrl+Enter or OK, cancel with X.",
+                "7": "Multi-line component names and notes are now fully supported (#127).",
+                "8": "Toolbar improvements: dock support, hide/show toggle, and better preview positioning.",
+                "9": "Map title, anchors, annotations, and link context text support inline editing.",
+                "10": "Cross-browser fixes for Safari and Chrome inline editor behavior.",
+                "11": "Market and Ecosystem linking pulse indicator sizing improved.",
+                "12": "Link relationship syntax highlighting now supports slash names (#176).",
+                "13": "General bug fixes and stability improvements across editing, linking, and toolbar interactions.",
+                "14": "Fixed annotation number centering for large values in annotation circles (#129).",
+                "15": "Fixed map title inline edit save/cancel controls being partially hidden by the canvas in Chrome (#272)."
+            },
+            "releaseLabel": "February 2026 release",
+            "contact": "Reach out on linkedin.com/in/skels or on github.com/damonsk/onlinewardleymaps",
+            "contactPrefix": "Reach out on",
+            "contactOr": "or on"
+        }
+    }
+}

@@ -1,0 +1,475 @@
+{
+    "app": {
+        "title": "Wardley Maps",
+        "name": "Online Wardley Maps",
+        "description": "Create and share Wardley Maps online"
+    },
+    "common": {
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "cancel": "Cancel",
+        "save": "Save",
+        "new": "New",
+        "delete": "Delete",
+        "edit": "Edit",
+        "add": "Add",
+        "remove": "Remove",
+        "yes": "Yes",
+        "no": "No",
+        "ok": "OK",
+        "back": "Back",
+        "next": "Next",
+        "close": "Close",
+        "confirm": "Confirm",
+        "update": "Update",
+        "rename": "Rename",
+        "closeNotification": "Close notification"
+    },
+    "navigation": {
+        "home": "Home",
+        "about": "About",
+        "help": "Help",
+        "settings": "Settings",
+        "language": "Language",
+        "menu": "menu",
+        "dashboard": "Dashboard",
+        "editor": "Editor",
+        "enableDarkTheme": "Enable Dark Theme",
+        "enableLightTheme": "Enable Light Theme"
+    },
+    "header": {
+        "editorMode": "Editor Mode",
+        "presentationMode": "Presentation Mode",
+        "exampleMap": "Example Map",
+        "getCloneUrl": "Get Clone URL",
+        "showLineNumbers": "Show Line Numbers",
+        "hideLineNumbers": "Hide Line Numbers",
+        "showEvolvedLinks": "Show Evolved Links",
+        "hideEvolvedLinks": "Hide Evolved Links",
+        "usageGuide": "Usage Guide",
+        "becomePatron": "Become a Patron ❤️"
+    },
+    "map": {
+        "title": {
+            "placeholder": "Enter map title",
+            "ariaLabel": "Edit map title"
+        },
+        "newMap": "New Map",
+        "saveMap": "Save Map",
+        "loadMap": "Load Map",
+        "exportMap": "Export Map",
+        "shareMap": "Share Map",
+        "cloneMap": "Clone Map",
+        "deleteMap": "Delete Map",
+        "mapName": "Map Name",
+        "mapDescription": "Map Description",
+        "yourMap": "Your Map",
+        "unsaved": "unsaved",
+        "saving": "saving...",
+        "contextMenu": {
+            "title": "Context menu",
+            "ariaLabel": "Context menu",
+            "editComponent": "Edit Component",
+            "deleteComponent": "Delete Component",
+            "deleteLink": "Delete Link",
+            "addInertia": "Add Inertia",
+            "removeInertia": "Remove Inertia",
+            "evolveComponent": "Evolve Component",
+            "mapStyles": {
+                "plain": "Plain",
+                "wardley": "Wardley",
+                "colour": "Colour"
+            },
+            "setMapSize": "Set Map Size",
+            "editMapAxis": "Edit Map Axis",
+            "delete": "Delete",
+            "editAnchor": "Edit Anchor",
+            "deleteAnchor": "Delete Anchor"
+        },
+        "toolbar": {
+            "group": "button group",
+            "select": "Select",
+            "pan": "Pan",
+            "zoomIn": "Zoom In",
+            "zoomOut": "Zoom Out",
+            "fit": "Fit",
+            "fullscreen": "Fullscreen",
+            "exitFullscreen": "Exit Fullscreen",
+            "pstTypeSelection": "PST type selection",
+            "wysiwygLabel": "Map component toolbar with keyboard shortcuts",
+            "dragHandle": "Drag handle to move toolbar",
+            "dragTitle": "Drag to move toolbar"
+        },
+        "feedback": {
+            "mapStyleChanged": "Map style changed to {{style}}",
+            "mapStyleChangeFailed": "Failed to change map style",
+            "mapSizeSet": "Map size set to {{width}}x{{height}}",
+            "mapSizeSetFailed": "Failed to set map size",
+            "evolutionStagesUpdated": "Evolution stages updated",
+            "evolutionStagesUpdateFailed": "Failed to update evolution stages",
+            "drawing": {
+                "clickAndDragPst": "Click and drag to draw {{label}} box",
+                "selectPstTypeFirst": "Select a PST type from the dropdown first",
+                "pstCreated": "{{label}} box created successfully! ({{boxSize}})",
+                "pstCreateFailed": "Failed to create PST box. Please try again."
+            },
+            "placement": {
+                "pipelineCreated": "Pipeline \"{{componentName}}\" created with default components!",
+                "componentAdded": "Component \"{{componentName}}\" added successfully!",
+                "addComponentFailed": "Failed to add component. Please try again."
+            },
+            "method": {
+                "hoverApply": "Hover over components to apply {{methodName}} method"
+            },
+            "linking": {
+                "hoverClickComponents": "Hover & click components to link",
+                "sourceSelected": "Selected \"{{componentName}}\" as source. Click another component to create a link.",
+                "cannotLinkSelf": "Cannot link a component to itself. Select a different component.",
+                "duplicateLink": "Link between \"{{sourceName}}\" and \"{{targetName}}\" already exists.",
+                "cancelled": "Linking cancelled",
+                "noSourceSelected": "No source component selected for linking",
+                "createdComponentAndLinked": "Created \"{{componentName}}\" and linked from \"{{sourceName}}\"",
+                "linkCreated": "Link created: \"{{sourceName}}\" -> \"{{targetName}}\"",
+                "createComponentAndLinkFailed": "Failed to create component and link. Please try again.",
+                "createLinkFailed": "Failed to create link. Please try again.",
+                "clickToCancel": "Click to cancel",
+                "sourceDeleted": "Source component deleted",
+                "targetDeleted": "Target component deleted",
+                "duplicateLinkShort": "Link already exists"
+            },
+            "pipeline": {
+                "componentAdded": "Component \"{{componentName}}\" added to pipeline \"{{pipelineName}}\"!",
+                "addFailed": "Failed to add component to pipeline \"{{pipelineName}}\". Please try again."
+            }
+        },
+        "evolution": {
+            "genesis": "Genesis",
+            "custom": "Custom",
+            "product": "Product",
+            "commodity": "Commodity"
+        },
+        "visibility": {
+            "invisible": "Invisible",
+            "visible": "Visible"
+        },
+        "axis": {
+            "valueChain": "Value Chain",
+            "uncharted": "Uncharted",
+            "industrialised": "Industrialised",
+            "genesis": "Genesis",
+            "customBuilt": "Custom Built",
+            "product": "Product",
+            "productNote": "(+rental)",
+            "commodity": "Commodity",
+            "commodityNote": "(+utility)",
+            "evolution": "Evolution"
+        },
+        "untitled": "Untitled Map"
+    },
+    "components": {
+        "component": "Component",
+        "components": "Components",
+        "addComponent": "Add Component",
+        "editComponent": "Edit Component",
+        "deleteComponent": "Delete Component",
+        "componentName": "Component Name",
+        "maturity": "Maturity",
+        "visibility": "Visibility",
+        "inertia": "Inertia",
+        "linkComponents": "Link Components",
+        "type": "Type",
+        "text": "Text",
+        "saveError": "Error saving component: {{error}}"
+    },
+    "links": {
+        "link": "Link",
+        "links": "Links",
+        "addLink": "Add Link",
+        "deleteLink": "Delete Link",
+        "linkType": "Link Type",
+        "flow": "Flow"
+    },
+    "annotations": {
+        "annotation": "Annotation",
+        "annotations": "Annotations",
+        "addAnnotation": "Add Annotation",
+        "editAnnotation": "Edit Annotation",
+        "deleteAnnotation": "Delete Annotation",
+        "annotationText": "Annotation Text",
+        "saveError": "Error saving note: {{error}}"
+    },
+    "anchors": {
+        "saveError": "Error saving anchor: {{error}}"
+    },
+    "iterations": {
+        "iteration": "Iteration",
+        "iterations": "Iterations",
+        "addIteration": "Add Iteration",
+        "deleteIteration": "Delete Iteration",
+        "renameIteration": "Rename Iteration",
+        "iterationName": "Iteration Name",
+        "deleteConfirmation": "Are you sure you want to delete iteration '{{name}}'? This cannot be undone.",
+        "renamePrompt": "Enter a new name for the current iteration."
+    },
+    "editor": {
+        "mapText": "Map Text",
+        "preview": "Preview",
+        "syntax": "Syntax",
+        "help": "Help",
+        "examples": "Examples",
+        "usage": "Usage",
+        "example": "Example",
+        "usageDescription": "Quick reference of all available map elements. You can add an example to your map by clicking the available links.",
+        "inline": {
+            "ariaLabel": {
+                "multiLine": "Multi-line text editor",
+                "singleLine": "Text editor"
+            },
+            "validation": {
+                "required": "This field is required",
+                "minLength": "Minimum length is {{count}} characters",
+                "maxLength": "Maximum length is {{count}} characters",
+                "invalidFormat": "Invalid format",
+                "invalidCharacters": "Contains invalid characters",
+                "saveFailed": "Failed to save. Please try again."
+            },
+            "anchorPlaceholder": "Enter anchor name...\n(Ctrl+Enter to save)",
+            "componentPlaceholder": "Enter component name...\n(Ctrl+Enter to save)"
+        },
+        "link": {
+            "placeholder": "Enter link text...",
+            "ariaDescription": "Enter text to display on the link. Cannot contain line breaks or semicolons.",
+            "validation": {
+                "noLineBreaks": "Link text cannot contain line breaks",
+                "noSemicolons": "Link text cannot contain semicolons",
+                "updateFailed": "Failed to update link text",
+                "unexpectedError": "An unexpected error occurred"
+            }
+        },
+        "undo": {
+            "title": "Undo",
+            "description": "Undo last action",
+            "tooltip": "Click to undo the last action performed on the map"
+        },
+        "redo": {
+            "title": "Redo",
+            "description": "Redo last undone action",
+            "tooltip": "Click to redo the last action that was undone"
+        },
+        "validation": {
+            "error": "Validation Error",
+            "lineError": "Error on line {{line}}",
+            "componentNotFound": "Component '{{component}}' not found",
+            "invalidSyntax": "Invalid syntax",
+            "elementNotFound": "Map element not found or invalid syntax"
+        },
+        "usages": {
+            "to_set_the_title": "To set the title",
+            "to_create_a_component": "To create a component",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]": "component Name [Visibility (Y Axis), Maturity (X Axis)]",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]_inertia": "component Name [Visibility (Y Axis), Maturity (X Axis)] inertia",
+            "to_evolve_a_component": "To evolve a component",
+            "evole_name_(x_axis)": "evole Name (X Axis)",
+            "to_evolve_a_component_with_new_name": "To evolve a component with new name",
+            "evole_name->newname_(x_axis)": "evole Name->NewName (X Axis)",
+            "to_link_components": "To link components",
+            "to_indicate_flow": "To indicate flow",
+            "to_create_a_market": "To create a market",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]_(market)": "component Name [Visibility (Y Axis), Maturity (X Axis)] (market)",
+            "to_set_component_as_pipeline:": "To set component as pipeline:",
+            "pipeline_component_name_[x_axis_(start),_x_axis_(end)]": "pipeline Component Name [X Axis (start), X Axis (end)]",
+            "to_indicate_flow_-_past_components_only": "To indicate flow - past components only",
+            "to_indicate_flow_-_future_components_only": "To indicate flow - future components only",
+            "to_indicate_flow_-_with_label": "To indicate flow - with label",
+            "pioneers,_settlers,_townplanners_area": "Pioneers, Settlers, Townplanners area",
+            "add_areas_indicating_which_type_of_working_approach_supports_component_development": "Add areas indicating which type of working approach supports component development",
+            "build,_buy,_outsource_components": "Build, buy, outsource components",
+            "highlight_a_component_with_a_build,_buy,_or_outsource_method_of_execution": "Highlight a component with a build, buy, or outsource method of execution",
+            "inertia_-_component_likely_to_face_resistance_to_change": "Inertia - component likely to face resistance to change.",
+            "link_submap_to_a_component": "Link submap to a component",
+            "add_a_reference_link_to_a_submap": {
+                "_a_component_becomes_a_link_to_another_wardley_map": "Add a reference link to a submap. A component becomes a link to another Wardley Map"
+            },
+            "stages_of_evolution": "Stages of Evolution",
+            "hide_evolution_axis_or_change_stage_labels_(shown_by_default)": "Hide evolution axis or change stage labels (shown by default)",
+            "value_chain_axis": "Value Chain Axis",
+            "hide_the_value_chain_axis_(shown_by_default)": "Hide the value chain axis (shown by default)",
+            "add_notes": "Add notes",
+            "add_text_to_any_part_of_the_map": "Add text to any part of the map",
+            "available_styles": "Available styles",
+            "change_the_look_and_feel_of_a_map": "Change the look and feel of a map",
+            "accelerator/deaccelerator": "Accelerator/Deaccelerator",
+            "an_attempt_to_alter_the_map": "An attempt to alter the map"
+        },
+        "hideUsage": "Hide Usage",
+        "showUsage": "Show Usage"
+    },
+    "theme": {
+        "light": "Light Theme",
+        "dark": "Dark Theme",
+        "toggleTheme": "Toggle Theme"
+    },
+    "sharing": {
+        "shareMap": "Share Map",
+        "shareUrl": "Share URL",
+        "copyUrl": "Copy URL",
+        "urlCopied": "URL copied to clipboard",
+        "publicMap": "Public Map",
+        "privateMap": "Private Map",
+        "cloneUrl": "Clone URL",
+        "cloneDescription": "You can share this URL with others to allow them to create a new map using this map as its initial state.",
+        "url": "URL",
+        "copy": "Copy"
+    },
+    "export": {
+        "exportAs": "Export as",
+        "png": "PNG Image",
+        "mermaid": "Export as Mermaid",
+        "copyMermaid": "Copy as Mermaid",
+        "svg": "SVG Image",
+        "pdf": "PDF Document",
+        "json": "JSON Data",
+        "text": "Text Format"
+    },
+    "import": {
+        "importAs": "Import",
+        "fromMermaid": "Import from Mermaid",
+        "mermaidTitle": "Import Mermaid Wardley Map",
+        "mermaidDescription": "Paste Mermaid Wardley syntax here. The map will be converted into native OWM DSL and replace the current map text.",
+        "mermaidPlaceholder": "wardley-beta\ntitle My Map\ncomponent User [0.95, 0.95]\ncomponent API [0.6, 0.7]",
+        "importMermaid": "Import Mermaid"
+    },
+    "transfer": {
+        "label": "Import/Export"
+    },
+    "footer": {
+        "downloadExtension": "Download Visual Studio Code Extension",
+        "github": "GitHub Repository",
+        "wardleyMapping": "Wardley Mapping courtesy of Simon Wardley, CC BY-SA 4.0. To learn more, see",
+        "wardleyMappingLink": "the book",
+        "community": "Join the community",
+        "documentation": "Documentation",
+        "support": "Support",
+        "createdBy": "Created by",
+        "patreonAlt": "Become a Patron"
+    },
+    "dialogs": {
+        "areYouSure": "Are you sure?",
+        "deleteConfirmation": "This action cannot be undone.",
+        "unsavedChanges": "You have unsaved changes. Do you want to save them?",
+        "invalidInput": "Please enter a valid input.",
+        "networkError": "Network error. Please try again.",
+        "saveError": "Error saving. Please try again.",
+        "loadError": "Error loading. Please try again.",
+        "setMapSize": "Set Map Size",
+        "mapSizeDescription": "Set the dimensions for your map canvas. Values must be between 100 and 5000 pixels.",
+        "width": "Width",
+        "height": "Height",
+        "editMapAxis": "Edit Map Axis",
+        "mapAxisDescription": "Customize the evolution stage labels and control whether the evolution and value chain axes are visible on your map.",
+        "showEvolutionAxis": "Show evolution axis",
+        "showValueChainAxis": "Show value chain axis",
+        "stage1": "Stage 1 (Genesis)",
+        "stage2": "Stage 2 (Custom Built)",
+        "stage3": "Stage 3 (Product)",
+        "stage4": "Stage 4 (Commodity)",
+        "validation": {
+            "required": "{{field}} is required",
+            "invalidNumber": "{{field}} must be a valid number",
+            "wholeNumber": "{{field}} must be a whole number",
+            "tooSmall": "{{field}} must be at least {{min}}",
+            "tooLarge": "{{field}} must be no more than {{max}}",
+            "stageRequired": "Stage {{number}} name is required",
+            "stageTooLong": "Stage {{number}} name must be 50 characters or less"
+        }
+    },
+    "undoRedo": {
+        "error": {
+            "title": "Undo/Redo Error",
+            "description": "An error occurred in the undo/redo system. The application will continue to work, but undo/redo functionality may be limited.",
+            "detailsLabel": "Error Details"
+        }
+    },
+    "wysiwyg": {
+        "tooltips": {
+            "component": "Component (C)",
+            "inertia": "Inertia (I)",
+            "market": "Market (M)",
+            "ecosystem": "Ecosystem (E)",
+            "buildMethod": "Build Method (B)",
+            "buyMethod": "Buy Method (U)",
+            "outsourceMethod": "Outsource Method (O)",
+            "note": "Note (N)",
+            "pipeline": "Pipeline (P)",
+            "anchor": "Anchor (A)",
+            "link": "Link Components (L)",
+            "pst": "PST Boxes (T)"
+        },
+        "pst": {
+            "pioneers": "Pioneers",
+            "settlers": "Settlers",
+            "townPlanners": "Town Planners"
+        },
+        "undo": {
+            "noActions": "No actions to undo",
+            "withAction": "Undo: {{action}}"
+        },
+        "redo": {
+            "noActions": "No actions to redo",
+            "withAction": "Redo: {{action}}"
+        },
+        "instructions": {
+            "keyboardShortcuts": "Use keyboard shortcuts to quickly select tools: C for Component, L for Link, N for Note, P for Pipeline, A for Anchor, M for Method, T for PST. Press Escape to deselect."
+        }
+    },
+    "updates": {
+        "title": "What's New 🎉",
+        "latestAvailable": "You are now on version {{version}}.",
+        "placeholder": "We will add detailed release notes here soon.",
+        "dismiss": "Got it",
+        "june2026": {
+            "title": "June 2026 update highlights:",
+            "items": {
+                "1": "Fixed that bug where undo/redo would get out of sync with the actual map state, leading to unexpected behavior.",
+                "2": "Fixed that bug where the toolbar would not position correclty in the snap area when in presentation mode.",
+                "3": "Updated to latest major version of key dependencies."
+            }
+        },
+        "may2026": {
+            "title": "May 2026 update highlights:",
+            "items": {
+                "1": "Add map-axis controls for evolution and value chain visibility, including the ability to hide either axis from the DSL. (PR#309)",
+                "2": "`evolution --hide` now supports inline custom stage labels and empty stages, and `valuechain --hide` accepts trailing context.",
+                "3": "The canvas right-click editor has been expanded and renamed from “Edit Evolution Stages” to “Edit Map Axis”, with toggles for both axes.",
+                "4": "Linking now supports pipeline child components, including child-to-child links, with corrected rendering and preview alignment.",
+                "5": "Export as Mermaid and Copy as Mermaid are now available from the export menu.",
+                "6": "Import from Mermaid is now available from the menu, converting Mermaid Wardley syntax back into OWM map text (#318)."
+            }
+        },
+        "feb2026": {
+            "title": "February 2026 update highlights:",
+            "items": {
+                "1": "Added full WYSIWYG editing for major map elements.",
+                "2": "Expanded keyboard shortcuts, including improved linking with L.",
+                "3": "Right-click actions for delete, inertia add/remove, evolve, and map settings.",
+                "4": "Select links and press Delete/Backspace, or right-click links to delete.",
+                "5": "Hovering components now highlights Flow of Value lines in blue.",
+                "6": "Inline editing upgraded: double-click or Enter, save with Ctrl+Enter or OK, cancel with X.",
+                "7": "Multi-line component names and notes are now fully supported (#127).",
+                "8": "Toolbar improvements: dock support, hide/show toggle, and better preview positioning.",
+                "9": "Map title, anchors, annotations, and link context text support inline editing.",
+                "10": "Cross-browser fixes for Safari and Chrome inline editor behavior.",
+                "11": "Market and Ecosystem linking pulse indicator sizing improved.",
+                "12": "Link relationship syntax highlighting now supports slash names (#176).",
+                "13": "General bug fixes and stability improvements across editing, linking, and toolbar interactions.",
+                "14": "Fixed annotation number centering for large values in annotation circles (#129).",
+                "15": "Fixed map title inline edit save/cancel controls being partially hidden by the canvas in Chrome (#272)."
+            },
+            "releaseLabel": "February 2026 release",
+            "contact": "Reach out on linkedin.com/in/skels or on github.com/damonsk/onlinewardleymaps",
+            "contactPrefix": "Reach out on",
+            "contactOr": "or on"
+        }
+    }
+}

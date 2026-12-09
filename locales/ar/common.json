@@ -1,0 +1,475 @@
+{
+    "app": {
+        "title": "خرائط وردلي",
+        "name": "خرائط وردلي أونلاين",
+        "description": "أنشئ خرائط وردلي وشاركها عبر الإنترنت"
+    },
+    "common": {
+        "loading": "جارٍ التحميل...",
+        "error": "خطأ",
+        "success": "تم بنجاح",
+        "cancel": "إلغاء",
+        "save": "حفظ",
+        "new": "جديد",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "add": "إضافة",
+        "remove": "إزالة",
+        "yes": "نعم",
+        "no": "لا",
+        "ok": "موافق",
+        "back": "رجوع",
+        "next": "التالي",
+        "close": "إغلاق",
+        "confirm": "تأكيد",
+        "update": "تحديث",
+        "rename": "إعادة تسمية",
+        "closeNotification": "إغلاق التنبيه"
+    },
+    "navigation": {
+        "home": "الرئيسية",
+        "about": "حول الأداة",
+        "help": "المساعدة",
+        "settings": "الإعدادات",
+        "language": "اللغة",
+        "menu": "القائمة",
+        "dashboard": "لوحة التحكم",
+        "editor": "المحرر",
+        "enableDarkTheme": "تفعيل الوضع الداكن",
+        "enableLightTheme": "تفعيل الوضع الفاتح"
+    },
+    "header": {
+        "editorMode": "وضع التحرير",
+        "presentationMode": "وضع العرض",
+        "exampleMap": "خريطة نموذجية",
+        "getCloneUrl": "رابط النسخ",
+        "showLineNumbers": "إظهار أرقام الأسطر",
+        "hideLineNumbers": "إخفاء أرقام الأسطر",
+        "showEvolvedLinks": "إظهار روابط التطور",
+        "hideEvolvedLinks": "إخفاء روابط التطور",
+        "usageGuide": "دليل الاستخدام",
+        "becomePatron": "ادعم المشروع ❤️"
+    },
+    "map": {
+        "title": {
+            "placeholder": "اكتب عنوان الخريطة",
+            "ariaLabel": "تعديل عنوان الخريطة"
+        },
+        "newMap": "خريطة جديدة",
+        "saveMap": "حفظ الخريطة",
+        "loadMap": "فتح خريطة",
+        "exportMap": "تصدير الخريطة",
+        "shareMap": "مشاركة الخريطة",
+        "cloneMap": "نسخ الخريطة",
+        "deleteMap": "حذف الخريطة",
+        "mapName": "اسم الخريطة",
+        "mapDescription": "وصف الخريطة",
+        "yourMap": "خريطتك",
+        "unsaved": "غير محفوظة",
+        "saving": "جارٍ الحفظ...",
+        "contextMenu": {
+            "title": "قائمة الخيارات",
+            "ariaLabel": "قائمة الخيارات",
+            "editComponent": "تعديل المكوّن",
+            "deleteComponent": "حذف المكوّن",
+            "deleteLink": "حذف الرابط",
+            "addInertia": "إضافة مقاومة للتغيير",
+            "removeInertia": "إزالة مقاومة التغيير",
+            "evolveComponent": "تطوير المكوّن",
+            "mapStyles": {
+                "plain": "بسيط",
+                "wardley": "وردلي",
+                "colour": "ملوّن"
+            },
+            "setMapSize": "تحديد مقاس الخريطة",
+            "editMapAxis": "تعديل محاور الخريطة",
+            "delete": "حذف",
+            "editAnchor": "تعديل نقطة الارتكاز",
+            "deleteAnchor": "حذف نقطة الارتكاز"
+        },
+        "toolbar": {
+            "group": "مجموعة الأزرار",
+            "select": "تحديد",
+            "pan": "تحريك",
+            "zoomIn": "تكبير",
+            "zoomOut": "تصغير",
+            "fit": "ملاءمة الشاشة",
+            "fullscreen": "ملء الشاشة",
+            "exitFullscreen": "الخروج من ملء الشاشة",
+            "pstTypeSelection": "اختيار نوع فريق العمل (PST)",
+            "wysiwygLabel": "شريط أدوات مكونات الخريطة مع اختصارات لوحة المفاتيح",
+            "dragHandle": "مقبض لتحريك شريط الأدوات",
+            "dragTitle": "اسحب لتحريك شريط الأدوات"
+        },
+        "feedback": {
+            "mapStyleChanged": "تم تغيير نمط الخريطة إلى {{style}}",
+            "mapStyleChangeFailed": "تعذّر تغيير نمط الخريطة",
+            "mapSizeSet": "تم تحديد مقاس الخريطة {{width}}×{{height}}",
+            "mapSizeSetFailed": "تعذّر تحديد مقاس الخريطة",
+            "evolutionStagesUpdated": "تم تحديث مراحل التطور",
+            "evolutionStagesUpdateFailed": "تعذّر تحديث مراحل التطور",
+            "drawing": {
+                "clickAndDragPst": "اضغط واسحب لرسم مربع {{label}}",
+                "selectPstTypeFirst": "اختر نوع فريق العمل (PST) من القائمة أولاً",
+                "pstCreated": "تم إنشاء مربع {{label}} بنجاح ({{boxSize}})",
+                "pstCreateFailed": "تعذّر إنشاء مربع فريق العمل. حاول مرة أخرى."
+            },
+            "placement": {
+                "pipelineCreated": "تم إنشاء خط التطوير \"{{componentName}}\" مع مكوناته الافتراضية",
+                "componentAdded": "تمت إضافة المكوّن \"{{componentName}}\" بنجاح",
+                "addComponentFailed": "تعذّرت إضافة المكوّن. حاول مرة أخرى."
+            },
+            "method": {
+                "hoverApply": "مرّر المؤشر فوق المكونات لتطبيق أسلوب {{methodName}}"
+            },
+            "linking": {
+                "hoverClickComponents": "مرّر المؤشر واضغط على المكونات لربطها",
+                "sourceSelected": "تم اختيار \"{{componentName}}\" كمصدر. اضغط على مكوّن آخر لإنشاء الرابط.",
+                "cannotLinkSelf": "لا يمكن ربط المكوّن بنفسه. اختر مكوّناً آخر.",
+                "duplicateLink": "يوجد رابط بالفعل بين \"{{sourceName}}\" و\"{{targetName}}\".",
+                "cancelled": "تم إلغاء الربط",
+                "noSourceSelected": "لم يتم اختيار مكوّن المصدر للربط",
+                "createdComponentAndLinked": "تم إنشاء \"{{componentName}}\" وربطه من \"{{sourceName}}\"",
+                "linkCreated": "تم إنشاء الرابط: \"{{sourceName}}\" ← \"{{targetName}}\"",
+                "createComponentAndLinkFailed": "تعذّر إنشاء المكوّن والرابط. حاول مرة أخرى.",
+                "createLinkFailed": "تعذّر إنشاء الرابط. حاول مرة أخرى.",
+                "clickToCancel": "اضغط للإلغاء",
+                "sourceDeleted": "تم حذف مكوّن المصدر",
+                "targetDeleted": "تم حذف المكوّن الهدف",
+                "duplicateLinkShort": "الرابط موجود مسبقاً"
+            },
+            "pipeline": {
+                "componentAdded": "تمت إضافة المكوّن \"{{componentName}}\" إلى خط التطوير \"{{pipelineName}}\"",
+                "addFailed": "تعذّرت إضافة المكوّن إلى خط التطوير \"{{pipelineName}}\". حاول مرة أخرى."
+            }
+        },
+        "evolution": {
+            "genesis": "النشأة",
+            "custom": "حسب الطلب",
+            "product": "منتج",
+            "commodity": "سلعة"
+        },
+        "visibility": {
+            "invisible": "غير مرئي",
+            "visible": "مرئي"
+        },
+        "axis": {
+            "valueChain": "سلسلة القيمة",
+            "uncharted": "منطقة مجهولة",
+            "industrialised": "منطقة صناعية",
+            "genesis": "النشأة",
+            "customBuilt": "مبني حسب الطلب",
+            "product": "منتج",
+            "productNote": "(+تأجير)",
+            "commodity": "سلعة",
+            "commodityNote": "(+خدمة عامة)",
+            "evolution": "التطور"
+        },
+        "untitled": "خريطة بدون عنوان"
+    },
+    "components": {
+        "component": "مكوّن",
+        "components": "المكونات",
+        "addComponent": "إضافة مكوّن",
+        "editComponent": "تعديل المكوّن",
+        "deleteComponent": "حذف المكوّن",
+        "componentName": "اسم المكوّن",
+        "maturity": "النضج",
+        "visibility": "الظهور",
+        "inertia": "مقاومة التغيير",
+        "linkComponents": "ربط المكونات",
+        "type": "النوع",
+        "text": "النص",
+        "saveError": "خطأ في حفظ المكوّن: {{error}}"
+    },
+    "links": {
+        "link": "رابط",
+        "links": "الروابط",
+        "addLink": "إضافة رابط",
+        "deleteLink": "حذف الرابط",
+        "linkType": "نوع الرابط",
+        "flow": "تدفق"
+    },
+    "annotations": {
+        "annotation": "تعليق",
+        "annotations": "التعليقات",
+        "addAnnotation": "إضافة تعليق",
+        "editAnnotation": "تعديل التعليق",
+        "deleteAnnotation": "حذف التعليق",
+        "annotationText": "نص التعليق",
+        "saveError": "خطأ في حفظ الملاحظة: {{error}}"
+    },
+    "anchors": {
+        "saveError": "خطأ في حفظ نقطة الارتكاز: {{error}}"
+    },
+    "iterations": {
+        "iteration": "نسخة",
+        "iterations": "النسخ",
+        "addIteration": "إضافة نسخة",
+        "deleteIteration": "حذف النسخة",
+        "renameIteration": "إعادة تسمية النسخة",
+        "iterationName": "اسم النسخة",
+        "deleteConfirmation": "هل أنت متأكد من حذف النسخة '{{name}}'؟ لا يمكن التراجع عن هذا الإجراء.",
+        "renamePrompt": "اكتب اسماً جديداً للنسخة الحالية."
+    },
+    "editor": {
+        "mapText": "نص الخريطة",
+        "preview": "معاينة",
+        "syntax": "الصيغة",
+        "help": "المساعدة",
+        "examples": "أمثلة",
+        "usage": "طريقة الاستخدام",
+        "example": "مثال",
+        "usageDescription": "مرجع سريع لجميع عناصر الخريطة. يمكنك إضافة أي مثال إلى خريطتك بالضغط على الروابط المتاحة.",
+        "inline": {
+            "ariaLabel": {
+                "multiLine": "محرر نص متعدد الأسطر",
+                "singleLine": "محرر نص"
+            },
+            "validation": {
+                "required": "هذا الحقل مطلوب",
+                "minLength": "الحد الأدنى {{count}} حرفاً",
+                "maxLength": "الحد الأقصى {{count}} حرفاً",
+                "invalidFormat": "الصيغة غير صحيحة",
+                "invalidCharacters": "يحتوي على رموز غير مسموحة",
+                "saveFailed": "تعذّر الحفظ. حاول مرة أخرى."
+            },
+            "anchorPlaceholder": "اكتب اسم نقطة الارتكاز...\n(Ctrl+Enter للحفظ)",
+            "componentPlaceholder": "اكتب اسم المكوّن...\n(Ctrl+Enter للحفظ)"
+        },
+        "link": {
+            "placeholder": "اكتب نص الرابط...",
+            "ariaDescription": "اكتب النص الذي يظهر على الرابط. لا يمكن أن يحتوي على أسطر جديدة أو فاصلة منقوطة.",
+            "validation": {
+                "noLineBreaks": "نص الرابط لا يمكن أن يحتوي على أسطر جديدة",
+                "noSemicolons": "نص الرابط لا يمكن أن يحتوي على فاصلة منقوطة",
+                "updateFailed": "تعذّر تحديث نص الرابط",
+                "unexpectedError": "حدث خطأ غير متوقع"
+            }
+        },
+        "undo": {
+            "title": "تراجع",
+            "description": "التراجع عن آخر إجراء",
+            "tooltip": "اضغط للتراجع عن آخر إجراء تم على الخريطة"
+        },
+        "redo": {
+            "title": "إعادة",
+            "description": "إعادة آخر إجراء تم التراجع عنه",
+            "tooltip": "اضغط لإعادة آخر إجراء تم التراجع عنه"
+        },
+        "validation": {
+            "error": "خطأ في الصيغة",
+            "lineError": "خطأ في السطر {{line}}",
+            "componentNotFound": "المكوّن '{{component}}' غير موجود",
+            "invalidSyntax": "صيغة غير صحيحة",
+            "elementNotFound": "عنصر الخريطة غير موجود أو الصيغة غير صحيحة"
+        },
+        "usages": {
+            "to_set_the_title": "لكتابة عنوان الخريطة",
+            "to_create_a_component": "لإنشاء مكوّن",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]": "component ⁨الاسم⁩ [⁨الظهور (المحور الرأسي)⁩, ⁨النضج (المحور الأفقي)⁩]",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]_inertia": "component ⁨الاسم⁩ [⁨الظهور (المحور الرأسي)⁩, ⁨النضج (المحور الأفقي)⁩] inertia",
+            "to_evolve_a_component": "لتطوير مكوّن",
+            "evole_name_(x_axis)": "evolve ⁨الاسم⁩ (⁨المحور الأفقي⁩)",
+            "to_evolve_a_component_with_new_name": "لتطوير مكوّن باسم جديد",
+            "evole_name->newname_(x_axis)": "evolve ⁨الاسم⁩->⁨الاسم الجديد⁩ (⁨المحور الأفقي⁩)",
+            "to_link_components": "لربط المكونات",
+            "to_indicate_flow": "لتوضيح التدفق",
+            "to_create_a_market": "لإنشاء سوق",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]_(market)": "component ⁨الاسم⁩ [⁨الظهور (المحور الرأسي)⁩, ⁨النضج (المحور الأفقي)⁩] (market)",
+            "to_set_component_as_pipeline:": "لتحويل المكوّن إلى خط تطوير:",
+            "pipeline_component_name_[x_axis_(start),_x_axis_(end)]": "pipeline ⁨اسم المكوّن⁩ [⁨بداية المحور الأفقي⁩, ⁨نهاية المحور الأفقي⁩]",
+            "to_indicate_flow_-_past_components_only": "لتوضيح التدفق (المكونات السابقة فقط)",
+            "to_indicate_flow_-_future_components_only": "لتوضيح التدفق (المكونات المستقبلية فقط)",
+            "to_indicate_flow_-_with_label": "لتوضيح التدفق مع عنوان",
+            "pioneers,_settlers,_townplanners_area": "منطقة الروّاد والمستوطنين ومخططي المدن",
+            "add_areas_indicating_which_type_of_working_approach_supports_component_development": "إضافة مناطق توضح أسلوب العمل المناسب لتطوير المكوّن",
+            "build,_buy,_outsource_components": "مكونات البناء أو الشراء أو الإسناد الخارجي",
+            "highlight_a_component_with_a_build,_buy,_or_outsource_method_of_execution": "تمييز المكوّن بأسلوب تنفيذه: بناء داخلي أو شراء أو إسناد خارجي",
+            "inertia_-_component_likely_to_face_resistance_to_change": "مقاومة التغيير (مكوّن يُتوقع أن يواجه مقاومة عند تغييره).",
+            "link_submap_to_a_component": "ربط خريطة فرعية بمكوّن",
+            "add_a_reference_link_to_a_submap": {
+                "_a_component_becomes_a_link_to_another_wardley_map": "إضافة رابط إلى خريطة فرعية، فيصبح المكوّن رابطاً إلى خريطة وردلي أخرى"
+            },
+            "stages_of_evolution": "مراحل التطور",
+            "hide_evolution_axis_or_change_stage_labels_(shown_by_default)": "إخفاء محور التطور أو تغيير أسماء مراحله (يظهر افتراضياً)",
+            "value_chain_axis": "محور سلسلة القيمة",
+            "hide_the_value_chain_axis_(shown_by_default)": "إخفاء محور سلسلة القيمة (يظهر افتراضياً)",
+            "add_notes": "إضافة ملاحظات",
+            "add_text_to_any_part_of_the_map": "إضافة نص في أي جزء من الخريطة",
+            "available_styles": "الأنماط المتاحة",
+            "change_the_look_and_feel_of_a_map": "تغيير شكل الخريطة ومظهرها",
+            "accelerator/deaccelerator": "عوامل التسريع والإبطاء",
+            "an_attempt_to_alter_the_map": "محاولة لتغيير مسار الخريطة"
+        },
+        "hideUsage": "إخفاء الدليل",
+        "showUsage": "إظهار الدليل"
+    },
+    "theme": {
+        "light": "الوضع الفاتح",
+        "dark": "الوضع الداكن",
+        "toggleTheme": "تبديل الوضع"
+    },
+    "sharing": {
+        "shareMap": "مشاركة الخريطة",
+        "shareUrl": "رابط المشاركة",
+        "copyUrl": "نسخ الرابط",
+        "urlCopied": "تم نسخ الرابط",
+        "publicMap": "خريطة عامة",
+        "privateMap": "خريطة خاصة",
+        "cloneUrl": "رابط النسخ",
+        "cloneDescription": "شارك هذا الرابط مع الآخرين ليتمكنوا من إنشاء خريطة جديدة تبدأ من نفس محتوى هذه الخريطة.",
+        "url": "الرابط",
+        "copy": "نسخ"
+    },
+    "export": {
+        "exportAs": "تصدير بصيغة",
+        "png": "صورة PNG",
+        "mermaid": "تصدير بصيغة Mermaid",
+        "copyMermaid": "نسخ بصيغة Mermaid",
+        "svg": "صورة SVG",
+        "pdf": "ملف PDF",
+        "json": "بيانات JSON",
+        "text": "نص"
+    },
+    "import": {
+        "importAs": "استيراد",
+        "fromMermaid": "استيراد من Mermaid",
+        "mermaidTitle": "استيراد خريطة وردلي بصيغة Mermaid",
+        "mermaidDescription": "الصق هنا نص خريطة وردلي بصيغة Mermaid. سيتم تحويله إلى صيغة الأداة واستبدال نص الخريطة الحالي.",
+        "mermaidPlaceholder": "wardley-beta\ntitle خريطتي\ncomponent المستخدم [0.95, 0.95]\ncomponent الواجهة البرمجية [0.6, 0.7]",
+        "importMermaid": "استيراد"
+    },
+    "transfer": {
+        "label": "استيراد/تصدير"
+    },
+    "footer": {
+        "downloadExtension": "تحميل إضافة Visual Studio Code",
+        "github": "مستودع GitHub",
+        "wardleyMapping": "منهجية خرائط وردلي من ابتكار سايمون وردلي، برخصة CC BY-SA 4.0. للمزيد راجع",
+        "wardleyMappingLink": "الكتاب",
+        "community": "انضم إلى المجتمع",
+        "documentation": "التوثيق",
+        "support": "الدعم",
+        "createdBy": "من تطوير",
+        "patreonAlt": "ادعم المشروع"
+    },
+    "dialogs": {
+        "areYouSure": "هل أنت متأكد؟",
+        "deleteConfirmation": "لا يمكن التراجع عن هذا الإجراء.",
+        "unsavedChanges": "لديك تغييرات غير محفوظة. هل تريد حفظها؟",
+        "invalidInput": "يرجى إدخال قيمة صحيحة.",
+        "networkError": "خطأ في الاتصال. حاول مرة أخرى.",
+        "saveError": "حدث خطأ أثناء الحفظ. حاول مرة أخرى.",
+        "loadError": "حدث خطأ أثناء التحميل. حاول مرة أخرى.",
+        "setMapSize": "تحديد مقاس الخريطة",
+        "mapSizeDescription": "حدد أبعاد مساحة الخريطة. القيم المسموحة بين 100 و5000 بكسل.",
+        "width": "العرض",
+        "height": "الارتفاع",
+        "editMapAxis": "تعديل محاور الخريطة",
+        "mapAxisDescription": "خصّص أسماء مراحل التطور، وحدد إظهار أو إخفاء محور التطور ومحور سلسلة القيمة في الخريطة.",
+        "showEvolutionAxis": "إظهار محور التطور",
+        "showValueChainAxis": "إظهار محور سلسلة القيمة",
+        "stage1": "المرحلة 1 (النشأة)",
+        "stage2": "المرحلة 2 (مبني حسب الطلب)",
+        "stage3": "المرحلة 3 (منتج)",
+        "stage4": "المرحلة 4 (سلعة)",
+        "validation": {
+            "required": "{{field}} مطلوب",
+            "invalidNumber": "{{field}} يجب أن يكون رقماً صحيحاً",
+            "wholeNumber": "{{field}} يجب أن يكون عدداً صحيحاً بدون كسور",
+            "tooSmall": "{{field}} يجب ألا يقل عن {{min}}",
+            "tooLarge": "{{field}} يجب ألا يزيد عن {{max}}",
+            "stageRequired": "اسم المرحلة {{number}} مطلوب",
+            "stageTooLong": "اسم المرحلة {{number}} يجب ألا يتجاوز 50 حرفاً"
+        }
+    },
+    "undoRedo": {
+        "error": {
+            "title": "خطأ في التراجع/الإعادة",
+            "description": "حدث خطأ في نظام التراجع والإعادة. ستستمر الأداة في العمل، لكن قد تكون خاصية التراجع والإعادة محدودة.",
+            "detailsLabel": "تفاصيل الخطأ"
+        }
+    },
+    "wysiwyg": {
+        "tooltips": {
+            "component": "مكوّن (C)",
+            "inertia": "مقاومة التغيير (I)",
+            "market": "سوق (M)",
+            "ecosystem": "منظومة (E)",
+            "buildMethod": "بناء داخلي (B)",
+            "buyMethod": "شراء (U)",
+            "outsourceMethod": "إسناد خارجي (O)",
+            "note": "ملاحظة (N)",
+            "pipeline": "خط تطوير (P)",
+            "anchor": "نقطة ارتكاز (A)",
+            "link": "ربط المكونات (L)",
+            "pst": "مربعات فرق العمل (T)"
+        },
+        "pst": {
+            "pioneers": "الروّاد",
+            "settlers": "المستوطنون",
+            "townPlanners": "مخططو المدن"
+        },
+        "undo": {
+            "noActions": "لا توجد إجراءات للتراجع عنها",
+            "withAction": "تراجع: {{action}}"
+        },
+        "redo": {
+            "noActions": "لا توجد إجراءات لإعادتها",
+            "withAction": "إعادة: {{action}}"
+        },
+        "instructions": {
+            "keyboardShortcuts": "استخدم اختصارات لوحة المفاتيح لاختيار الأدوات بسرعة: C للمكوّن، L للربط، N للملاحظة، P لخط التطوير، A لنقطة الارتكاز، M للأسلوب، T لفرق العمل. اضغط Escape لإلغاء الاختيار."
+        }
+    },
+    "updates": {
+        "title": "الجديد 🎉",
+        "latestAvailable": "أنت الآن على الإصدار {{version}}.",
+        "placeholder": "سنضيف تفاصيل الإصدار هنا قريباً.",
+        "dismiss": "حسناً",
+        "june2026": {
+            "title": "أبرز تحديثات يونيو 2026:",
+            "items": {
+                "1": "إصلاح خلل كان يجعل التراجع والإعادة غير متزامنين مع حالة الخريطة الفعلية.",
+                "2": "إصلاح خلل في تموضع شريط الأدوات داخل منطقة الالتصاق في وضع العرض.",
+                "3": "تحديث المكتبات الأساسية إلى أحدث إصداراتها الرئيسية."
+            }
+        },
+        "may2026": {
+            "title": "أبرز تحديثات مايو 2026:",
+            "items": {
+                "1": "إضافة أدوات تحكم في محاور الخريطة لإظهار محور التطور ومحور سلسلة القيمة، مع إمكانية إخفاء أي منهما من نص الخريطة. (PR#309)",
+                "2": "الأمر `evolution --hide` يدعم الآن أسماء مراحل مخصصة ومراحل فارغة، والأمر `valuechain --hide` يقبل نصاً إضافياً بعده.",
+                "3": "توسيع محرر الزر الأيمن في مساحة الخريطة وتغيير اسمه من \"تعديل مراحل التطور\" إلى \"تعديل محاور الخريطة\"، مع مفاتيح تشغيل للمحورين.",
+                "4": "الربط يدعم الآن المكونات الفرعية داخل خط التطوير، بما فيها الربط بين مكونين فرعيين، مع تصحيح الرسم والمعاينة.",
+                "5": "خيارا التصدير والنسخ بصيغة Mermaid متاحان الآن من قائمة التصدير.",
+                "6": "الاستيراد من Mermaid متاح الآن من القائمة، ويحوّل صيغة Mermaid إلى نص خريطة في الأداة (#318)."
+            }
+        },
+        "feb2026": {
+            "title": "أبرز تحديثات فبراير 2026:",
+            "items": {
+                "1": "إضافة التحرير المرئي المباشر لعناصر الخريطة الرئيسية.",
+                "2": "توسيع اختصارات لوحة المفاتيح، وتحسين الربط باستخدام L.",
+                "3": "خيارات الزر الأيمن للحذف وإضافة أو إزالة مقاومة التغيير والتطوير وإعدادات الخريطة.",
+                "4": "حدد الروابط واضغط Delete أو Backspace، أو استخدم الزر الأيمن لحذفها.",
+                "5": "تمرير المؤشر فوق المكونات يبرز خطوط تدفق القيمة باللون الأزرق.",
+                "6": "تحسين التحرير المباشر: انقر مرتين أو اضغط Enter، واحفظ بـ Ctrl+Enter أو موافق، وألغِ بـ X.",
+                "7": "دعم كامل لأسماء المكونات والملاحظات متعددة الأسطر (#127).",
+                "8": "تحسينات شريط الأدوات: إمكانية التثبيت، وزر إظهار وإخفاء، وتموضع أفضل للمعاينة.",
+                "9": "دعم التحرير المباشر لعنوان الخريطة ونقاط الارتكاز والتعليقات ونصوص الروابط.",
+                "10": "إصلاحات للتحرير المباشر في متصفحي Safari وChrome.",
+                "11": "تحسين حجم مؤشر النبض عند ربط السوق والمنظومة.",
+                "12": "تلوين صيغة العلاقات يدعم الآن الأسماء التي تحتوي على شرطة مائلة (#176).",
+                "13": "إصلاحات عامة وتحسينات في الاستقرار للتحرير والربط وشريط الأدوات.",
+                "14": "إصلاح توسيط أرقام التعليقات الكبيرة داخل الدوائر (#129).",
+                "15": "إصلاح اختفاء جزء من أزرار حفظ وإلغاء تعديل عنوان الخريطة في Chrome (#272)."
+            },
+            "releaseLabel": "إصدار فبراير 2026",
+            "contact": "تواصل عبر linkedin.com/in/skels أو github.com/damonsk/onlinewardleymaps",
+            "contactPrefix": "تواصل عبر",
+            "contactOr": "أو عبر"
+        }
+    }
+}

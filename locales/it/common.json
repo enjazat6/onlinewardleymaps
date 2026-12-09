@@ -1,0 +1,441 @@
+{
+    "app": {
+        "title": "Mappe di Wardley",
+        "name": "Mappe di Wardley Online",
+        "description": "Crea e condividi Mappe di Wardley online"
+    },
+    "common": {
+        "loading": "Caricamento...",
+        "error": "Errore",
+        "success": "Successo",
+        "cancel": "Annulla",
+        "save": "Salva",
+        "new": "Nuovo",
+        "delete": "Elimina",
+        "edit": "Modifica",
+        "add": "Aggiungi",
+        "remove": "Rimuovi",
+        "yes": "Sì",
+        "no": "No",
+        "ok": "Va bene",
+        "back": "Indietro",
+        "next": "Avanti",
+        "close": "Chiudi",
+        "confirm": "Conferma",
+        "update": "Aggiorna",
+        "rename": "Rinomina",
+        "closeNotification": "Chiudi notifica"
+    },
+    "navigation": {
+        "home": "Pagina iniziale",
+        "about": "Informazioni",
+        "help": "Aiuto",
+        "settings": "Impostazioni",
+        "language": "Lingua",
+        "menu": "Menu",
+        "dashboard": "Dashboard",
+        "editor": "Editor",
+        "enableDarkTheme": "Attiva Tema Scuro",
+        "enableLightTheme": "Attiva Tema Chiaro"
+    },
+    "header": {
+        "editorMode": "Modalità Editor",
+        "presentationMode": "Modalità Presentazione",
+        "exampleMap": "Mappa di Esempio",
+        "getCloneUrl": "Ottieni URL Clone",
+        "showLineNumbers": "Mostra Numeri di Riga",
+        "hideLineNumbers": "Nascondi Numeri di Riga",
+        "showEvolvedLinks": "Mostra Collegamenti Evoluti",
+        "hideEvolvedLinks": "Nascondi Collegamenti Evoluti",
+        "usageGuide": "Guida all'Uso",
+        "becomePatron": "Diventa Sostenitore ❤️"
+    },
+    "map": {
+        "title": {
+            "placeholder": "Enter map title",
+            "ariaLabel": "Edit map title"
+        },
+        "newMap": "Nuova Mappa",
+        "saveMap": "Salva Mappa",
+        "loadMap": "Carica Mappa",
+        "exportMap": "Esporta Mappa",
+        "shareMap": "Condividi Mappa",
+        "cloneMap": "Clona Mappa",
+        "deleteMap": "Elimina Mappa",
+        "mapName": "Nome della Mappa",
+        "mapDescription": "Descrizione della Mappa",
+        "toolbar": {
+            "group": "gruppo di pulsanti",
+            "select": "Seleziona",
+            "pan": "Sposta",
+            "zoomIn": "Ingrandisci",
+            "zoomOut": "Rimpicciolisci",
+            "fit": "Adatta",
+            "fullscreen": "Schermo Intero",
+            "exitFullscreen": "Esci da Schermo Intero",
+            "pstTypeSelection": "Selezione tipo PST",
+            "wysiwygLabel": "Barra degli strumenti dei componenti mappa con scorciatoie da tastiera",
+            "dragHandle": "Maniglia di trascinamento per spostare la barra degli strumenti",
+            "dragTitle": "Trascina per spostare la barra degli strumenti"
+        },
+        "feedback": {
+            "mapStyleChanged": "Stile mappa cambiato in {{style}}",
+            "mapStyleChangeFailed": "Impossibile cambiare lo stile della mappa",
+            "mapSizeSet": "Dimensione mappa impostata a {{width}}x{{height}}",
+            "mapSizeSetFailed": "Impossibile impostare la dimensione della mappa",
+            "evolutionStagesUpdated": "Fasi di evoluzione aggiornate",
+            "evolutionStagesUpdateFailed": "Impossibile aggiornare le fasi di evoluzione",
+            "drawing": {
+                "clickAndDragPst": "Fai clic e trascina per disegnare un riquadro {{label}}",
+                "selectPstTypeFirst": "Seleziona prima un tipo PST dal menu a discesa",
+                "pstCreated": "Riquadro {{label}} creato correttamente. ({{boxSize}})",
+                "pstCreateFailed": "Impossibile creare il riquadro PST. Riprova."
+            },
+            "placement": {
+                "pipelineCreated": "Pipeline {{componentName}} creata con componenti predefiniti.",
+                "componentAdded": "Componente {{componentName}} aggiunto con successo.",
+                "addComponentFailed": "Impossibile aggiungere il componente. Riprova."
+            },
+            "method": {
+                "hoverApply": "Passa sui componenti per applicare il metodo {{methodName}}"
+            },
+            "linking": {
+                "hoverClickComponents": "Passa sui componenti e fai clic per collegarli",
+                "sourceSelected": "{{componentName}} selezionato come sorgente. Fai clic su un altro componente per creare un collegamento.",
+                "cannotLinkSelf": "Non puoi collegare un componente a se stesso. Seleziona un altro componente.",
+                "duplicateLink": "Esiste già un collegamento tra {{sourceName}} e {{targetName}}.",
+                "cancelled": "Collegamento annullato",
+                "noSourceSelected": "Nessun componente sorgente selezionato per il collegamento",
+                "createdComponentAndLinked": "{{componentName}} creato e collegato da {{sourceName}}",
+                "linkCreated": "Collegamento creato: {{sourceName}} -> {{targetName}}",
+                "createComponentAndLinkFailed": "Impossibile creare componente e collegamento. Riprova.",
+                "createLinkFailed": "Impossibile creare il collegamento. Riprova.",
+                "clickToCancel": "Clicca per annullare",
+                "sourceDeleted": "Componente sorgente eliminato",
+                "targetDeleted": "Componente destinazione eliminato",
+                "duplicateLinkShort": "Il collegamento esiste già"
+            },
+            "pipeline": {
+                "componentAdded": "Componente {{componentName}} aggiunto alla pipeline {{pipelineName}}.",
+                "addFailed": "Impossibile aggiungere il componente alla pipeline {{pipelineName}}. Riprova."
+            }
+        },
+        "evolution": {
+            "genesis": "Genesi",
+            "custom": "Personalizzato",
+            "product": "Prodotto",
+            "commodity": "Commodità"
+        },
+        "visibility": {
+            "invisible": "Invisibile",
+            "visible": "Visibile"
+        },
+        "yourMap": "La Vostra Mappa",
+        "unsaved": "non salvato",
+        "saving": "salvando...",
+        "contextMenu": {
+            "title": "Menu contestuale",
+            "ariaLabel": "Menu contestuale",
+            "editComponent": "Edit Component",
+            "deleteComponent": "Delete Component",
+            "deleteLink": "Delete Link",
+            "addInertia": "Add Inertia",
+            "removeInertia": "Remove Inertia",
+            "evolveComponent": "Evolve Component",
+            "mapStyles": {
+                "plain": "Plain",
+                "wardley": "Wardley",
+                "colour": "Colour"
+            },
+            "setMapSize": "Set Map Size",
+            "editMapAxis": "Modifica Assi della Mappa",
+            "delete": "Delete"
+        }
+    },
+    "components": {
+        "component": "Componente",
+        "components": "Componenti",
+        "addComponent": "Aggiungi Componente",
+        "editComponent": "Modifica Componente",
+        "deleteComponent": "Elimina Componente",
+        "componentName": "Nome Componente",
+        "maturity": "Maturità",
+        "visibility": "Visibilità",
+        "inertia": "Inerzia",
+        "linkComponents": "Collega Componenti",
+        "type": "Tipo",
+        "text": "Testo",
+        "saveError": "Errore nel salvare il componente: {{error}}"
+    },
+    "links": {
+        "link": "Collegamento",
+        "links": "Collegamenti",
+        "addLink": "Aggiungi Collegamento",
+        "deleteLink": "Elimina Collegamento",
+        "linkType": "Tipo di Collegamento",
+        "flow": "Flusso"
+    },
+    "annotations": {
+        "annotation": "Annotazione",
+        "annotations": "Annotazioni",
+        "addAnnotation": "Aggiungi Annotazione",
+        "editAnnotation": "Modifica Annotazione",
+        "deleteAnnotation": "Elimina Annotazione",
+        "annotationText": "Testo Annotazione",
+        "saveError": "Errore nel salvare la nota: {{error}}"
+    },
+    "iterations": {
+        "iteration": "Iterazione",
+        "iterations": "Iterazioni",
+        "addIteration": "Aggiungi Iterazione",
+        "deleteIteration": "Elimina Iterazione",
+        "renameIteration": "Rinomina Iterazione",
+        "deleteConfirmation": "Sei sicuro di voler eliminare l'iterazione '{{name}}'? Questa azione non può essere annullata.",
+        "renamePrompt": "Inserisci un nuovo nome per l'iterazione corrente.",
+        "iterationName": "Nome Iterazione"
+    },
+    "editor": {
+        "mapText": "Testo Mappa",
+        "preview": "Anteprima",
+        "syntax": "Sintassi",
+        "help": "Aiuto",
+        "examples": "Esempi",
+        "usage": "Utilizzo",
+        "example": "Esempio",
+        "usageDescription": "Riferimento rapido di tutti gli elementi della mappa disponibili. Puoi aggiungere un esempio alla tua mappa facendo clic sui link disponibili.",
+        "undo": {
+            "title": "Annulla",
+            "description": "Annulla ultima azione",
+            "tooltip": "Clicca per annullare l'ultima azione eseguita sulla mappa"
+        },
+        "redo": {
+            "title": "Ripeti",
+            "description": "Ripeti ultima azione annullata",
+            "tooltip": "Clicca per ripetere l'ultima azione che è stata annullata"
+        },
+        "validation": {
+            "error": "Errore di Validazione",
+            "lineError": "Errore alla riga {{line}}",
+            "componentNotFound": "Componente '{{component}}' non trovato",
+            "invalidSyntax": "Sintassi non valida",
+            "elementNotFound": "Elemento della mappa non trovato o sintassi non valida"
+        },
+        "usages": {
+            "to_set_the_title": "Per impostare il titolo",
+            "to_create_a_component": "Per creare un componente",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]": "Nome Componente [Visibilità (Asse Y), Maturità (Asse X)]",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]_inertia": "Nome Componente [Visibilità (Asse Y), Maturità (Asse X)] inerzia",
+            "to_evolve_a_component": "Per evolvere un componente",
+            "evole_name_(x_axis)": "evolvi Nome (Asse X)",
+            "to_evolve_a_component_with_new_name": "Per evolvere un componente con un nuovo nome",
+            "evole_name->newname_(x_axis)": "evolvi Nome->NuovoNome (Asse X)",
+            "to_link_components": "Per collegare componenti",
+            "to_indicate_flow": "Per indicare il flusso",
+            "to_create_a_market": "Per creare un mercato",
+            "component_name_[visibility_(y_axis),_maturity_(x_axis)]_(market)": "Nome Componente [Visibilità (Asse Y), Maturità (Asse X)] (mercato)",
+            "to_set_component_as_pipeline:": "Per impostare un componente come pipeline:",
+            "pipeline_component_name_[x_axis_(start),_x_axis_(end)]": "pipeline Nome Componente [Asse X (inizio), Asse X (fine)]",
+            "to_indicate_flow_-_past_components_only": "Per indicare il flusso - solo componenti passati",
+            "to_indicate_flow_-_future_components_only": "Per indicare il flusso - solo componenti futuri",
+            "to_indicate_flow_-_with_label": "Per indicare il flusso - con etichetta",
+            "pioneers,_settlers,_townplanners_area": "Area pionieri, coloni, urbanisti",
+            "add_areas_indicating_which_type_of_working_approach_supports_component_development": "Aggiungi aree che indicano quale tipo di approccio lavorativo supporta lo sviluppo dei componenti",
+            "build,_buy,_outsource_components": "Componenti costruiti, acquistati, esternalizzati",
+            "highlight_a_component_with_a_build,_buy,_or_outsource_method_of_execution": "Evidenzia un componente con un metodo di esecuzione di costruzione, acquisto o esternalizzazione",
+            "inertia_-_component_likely_to_face_resistance_to_change": "Inerzia - componente che probabilmente affronterà resistenza al cambiamento."
+        },
+        "hideUsage": "Nascondi Utilizzo",
+        "showUsage": "Mostra Utilizzo",
+        "inline": {
+            "ariaLabel": {
+                "multiLine": "Editor di testo multi-riga",
+                "singleLine": "Editor di testo"
+            },
+            "validation": {
+                "required": "Questo campo è obbligatorio",
+                "minLength": "La lunghezza minima è {{count}} caratteri",
+                "maxLength": "La lunghezza massima è {{count}} caratteri",
+                "invalidFormat": "Formato non valido",
+                "invalidCharacters": "Contiene caratteri non validi",
+                "saveFailed": "Salvataggio fallito. Riprova."
+            }
+        },
+        "link": {
+            "placeholder": "Inserisci il testo del collegamento...",
+            "ariaDescription": "Inserisci il testo da visualizzare sul collegamento. Non può contenere interruzioni di riga o punti e virgola.",
+            "validation": {
+                "noLineBreaks": "Il testo del collegamento non può contenere interruzioni di riga",
+                "noSemicolons": "Il testo del collegamento non può contenere punti e virgola",
+                "updateFailed": "Aggiornamento del testo del collegamento fallito",
+                "unexpectedError": "Si è verificato un errore imprevisto"
+            }
+        }
+    },
+    "theme": {
+        "light": "Tema Chiaro",
+        "dark": "Tema Scuro",
+        "toggleTheme": "Cambia Tema"
+    },
+    "sharing": {
+        "shareMap": "Condividi Mappa",
+        "shareUrl": "Condividi URL",
+        "copyUrl": "Copia URL",
+        "urlCopied": "URL copiato negli appunti",
+        "publicMap": "Mappa Pubblica",
+        "privateMap": "Mappa Privata",
+        "cloneUrl": "URL Clone",
+        "cloneDescription": "Puoi condividere questo URL con altri per consentire loro di creare una nuova mappa utilizzando questa mappa come stato iniziale.",
+        "url": "Indirizzo web",
+        "copy": "Copia"
+    },
+    "export": {
+        "exportAs": "Esporta come",
+        "png": "Immagine PNG",
+        "mermaid": "Esporta come Mermaid",
+        "copyMermaid": "Copia come Mermaid",
+        "svg": "Immagine SVG",
+        "pdf": "Documento PDF",
+        "json": "Dati JSON",
+        "text": "Formato Testo"
+    },
+    "import": {
+        "importAs": "Importa",
+        "fromMermaid": "Importa da Mermaid",
+        "mermaidTitle": "Importa mappa Wardley Mermaid",
+        "mermaidDescription": "Incolla qui la sintassi Wardley di Mermaid. La mappa verra convertita nel DSL nativo di OWM e sostituira il testo attuale della mappa.",
+        "mermaidPlaceholder": "wardley-beta\ntitle La mia mappa\ncomponent Utente [0.95, 0.95]\ncomponent API [0.6, 0.7]",
+        "importMermaid": "Importa Mermaid"
+    },
+    "transfer": {
+        "label": "Importa/Esporta"
+    },
+    "footer": {
+        "github": "Repository GitHub",
+        "community": "Unisciti alla comunità",
+        "documentation": "Documentazione",
+        "support": "Supporto",
+        "downloadExtension": "Scarica Estensione Visual Studio Code",
+        "wardleyMapping": "Mappatura Wardley per gentile concessione di Simon Wardley, CC BY-SA 4.0. Per saperne di più, vedi",
+        "wardleyMappingLink": "il libro",
+        "createdBy": "Creato da",
+        "patreonAlt": "Diventa un Sostenitore"
+    },
+    "dialogs": {
+        "deleteConfirmation": "Questa azione non può essere annullata.",
+        "unsavedChanges": "Hai modifiche non salvate. Vuoi salvarle?",
+        "invalidInput": "Inserisci un input valido.",
+        "networkError": "Errore di rete. Riprova.",
+        "saveError": "Errore durante il salvataggio. Riprova.",
+        "loadError": "Errore durante il caricamento. Riprova.",
+        "areYouSure": "Sei sicuro?",
+        "setMapSize": "Imposta Dimensione Mappa",
+        "mapSizeDescription": "Imposta le dimensioni per il tuo canvas della mappa. I valori devono essere compresi tra 100 e 5000 pixel.",
+        "width": "Larghezza",
+        "height": "Altezza",
+        "editMapAxis": "Modifica Assi della Mappa",
+        "mapAxisDescription": "Personalizza le etichette delle fasi di evoluzione e controlla se gli assi di evoluzione e della catena del valore sono visibili sulla tua mappa.",
+        "showEvolutionAxis": "Mostra asse di evoluzione",
+        "showValueChainAxis": "Mostra asse della catena del valore",
+        "stage1": "Fase 1 (Genesi)",
+        "stage2": "Fase 2 (Personalizzato)",
+        "stage3": "Fase 3 (Prodotto)",
+        "stage4": "Fase 4 (Commodity)",
+        "validation": {
+            "required": "{{field}} è obbligatorio",
+            "invalidNumber": "{{field}} deve essere un numero valido",
+            "wholeNumber": "{{field}} deve essere un numero intero",
+            "tooSmall": "{{field}} deve essere almeno {{min}}",
+            "tooLarge": "{{field}} non deve superare {{max}}",
+            "stageRequired": "Il nome della Fase {{number}} è obbligatorio",
+            "stageTooLong": "Il nome della Fase {{number}} deve essere di 50 caratteri o meno"
+        }
+    },
+    "undoRedo": {
+        "error": {
+            "title": "Errore Annulla/Ripristina",
+            "description": "Si è verificato un errore nel sistema di annulla/ripristina. L'applicazione continuerà a funzionare, ma la funzionalità di annulla/ripristina potrebbe essere limitata.",
+            "detailsLabel": "Dettagli dell'Errore"
+        }
+    },
+    "wysiwyg": {
+        "tooltips": {
+            "component": "Componente (C)",
+            "inertia": "Inerzia (I)",
+            "market": "Mercato (M)",
+            "ecosystem": "Ecosistema (E)",
+            "buildMethod": "Metodo di Costruzione (B)",
+            "buyMethod": "Metodo di Acquisto (U)",
+            "outsourceMethod": "Metodo di Esternalizzazione (O)",
+            "note": "Nota (N)",
+            "pipeline": "Pipeline (P)",
+            "anchor": "Ancora (A)",
+            "link": "Collega Componenti (L)",
+            "pst": "Caselle PST (T)"
+        },
+        "pst": {
+            "pioneers": "Pionieri",
+            "settlers": "Coloni",
+            "townPlanners": "Urbanisti"
+        },
+        "undo": {
+            "noActions": "Nessuna azione da annullare",
+            "withAction": "Annulla: {{action}}"
+        },
+        "redo": {
+            "noActions": "Nessuna azione da ripristinare",
+            "withAction": "Ripristina: {{action}}"
+        },
+        "instructions": {
+            "keyboardShortcuts": "Usa le scorciatoie da tastiera per selezionare rapidamente gli strumenti: C per Componente, L per Collegamento, N per Nota, P per Pipeline, A per Ancora, M per Metodo, T per PST. Premi Escape per deselezionare."
+        }
+    },
+    "updates": {
+        "title": "What's New 🎉",
+        "latestAvailable": "Ora stai usando la versione {{version}}.",
+        "placeholder": "Aggiungeremo presto qui note di rilascio dettagliate.",
+        "dismiss": "Ho capito",
+        "june2026": {
+            "title": "Novita principali dell'aggiornamento di giugno 2026:",
+            "items": {
+                "1": "Corretto il bug per cui annulla/ripristina poteva andare fuori sincronia con lo stato reale della mappa, causando comportamenti imprevisti.",
+                "2": "Corretto il bug per cui la barra degli strumenti non si posizionava correttamente nell'area di aggancio in modalita presentazione.",
+                "3": "Aggiornate le dipendenze principali alle ultime versioni major."
+            }
+        },
+        "may2026": {
+            "title": "Novita principali dell'aggiornamento di maggio 2026:",
+            "items": {
+                "1": "La PR #309 aggiunge controlli degli assi della mappa per la visibilita di evoluzione e catena del valore, inclusa la possibilita di nascondere entrambi gli assi dal DSL.",
+                "2": "`evolution --hide` ora supporta etichette di fase personalizzate inline e fasi vuote, e `valuechain --hide` accetta contesto finale.",
+                "3": "L'editor del clic destro sul canvas e stato ampliato e rinominato da “Edit Evolution Stages” a “Edit Map Axis”, con interruttori per entrambi gli assi.",
+                "4": "Il collegamento ora supporta i componenti figlio delle pipeline, inclusi i collegamenti tra componenti figlio, con rendering e allineamento dell'anteprima corretti.",
+                "5": "“Esporta come Mermaid” e “Copia come Mermaid” sono ora disponibili dal menu di esportazione.",
+                "6": "“Importa da Mermaid” e ora disponibile dal menu e converte la sintassi Wardley di Mermaid di nuovo nel testo mappa OWM (#318)."
+            }
+        },
+        "feb2026": {
+            "title": "February 2026 update highlights:",
+            "items": {
+                "1": "Added full WYSIWYG editing for major map elements.",
+                "2": "Expanded keyboard shortcuts, including improved linking with L.",
+                "3": "Right-click actions for delete, inertia add/remove, evolve, and map settings.",
+                "4": "Select links and press Delete/Backspace, or right-click links to delete.",
+                "5": "Hovering components now highlights Flow of Value lines in blue.",
+                "6": "Inline editing upgraded: double-click or Enter, save with Ctrl+Enter or OK, cancel with X.",
+                "7": "Multi-line component names and notes are now fully supported (#127).",
+                "8": "Toolbar improvements: dock support, hide/show toggle, and better preview positioning.",
+                "9": "Map title, anchors, annotations, and link context text support inline editing.",
+                "10": "Cross-browser fixes for Safari and Chrome inline editor behavior.",
+                "11": "Market and Ecosystem linking pulse indicator sizing improved.",
+                "12": "Link relationship syntax highlighting now supports slash names (#176).",
+                "13": "General bug fixes and stability improvements across editing, linking, and toolbar interactions.",
+                "14": "Fixed annotation number centering for large values in annotation circles (#129).",
+                "15": "Fixed map title inline edit save/cancel controls being partially hidden by the canvas in Chrome (#272)."
+            },
+            "releaseLabel": "February 2026 release",
+            "contact": "Reach out on linkedin.com/in/skels or on github.com/damonsk/onlinewardleymaps",
+            "contactPrefix": "Reach out on",
+            "contactOr": "or on"
+        }
+    }
+}
