@@ -51,7 +51,7 @@ const Footer: React.FC = () => {
                             target="_blank"
                             sx={{cursor: 'pointer', display: 'inline-flex', lineHeight: 0, position: 'relative', zIndex: 1}}>
                             {/* eslint-disable-next-line @next/next/no-img-element */}
-                            <img alt={t('footer.patreonAlt', 'Become a Patron')} height="38" src="/become_a_patron_button.png" width="162" />
+                            <img alt={t('footer.patreonAlt', 'Become a Patron')} height="38" src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/become_a_patron_button.png`} width="162" />
                         </Link>
                     </Box>
                     

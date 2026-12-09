@@ -76,7 +76,9 @@ const Map: React.FC<MapProps> = props => {
 export const getStaticProps: GetStaticProps = async ({locale}) => {
     return {
         props: {
-            ...(await serverSideTranslations(locale ?? 'en', ['common'])),
+            ...(process.env.STATIC_EXPORT === '1'
+                ? await serverSideTranslations('en', ['common'], null, ['es', 'fr', 'de', 'it', 'pt', 'ja', 'zh', 'ko', 'ar'])
+                : await serverSideTranslations(locale ?? 'en', ['common'])),
         },
     };
 };

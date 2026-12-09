@@ -1,0 +1,40 @@
+name: Publish to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'frontend/**'
+      - '.github/workflows/github-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Enable Corepack
+        run: corepack enable
+      - name: Install dependencies
+        working-directory: frontend
+        run: yarn install --frozen-lockfile --ignore-engines
+      - name: Build static site
+        working-directory: frontend
+        env:
+          STATIC_EXPORT: '1'
+          BASE_PATH: /onlinewardleymaps
+          NEXT_TELEMETRY_DISABLED: '1'
+        run: npx next build && touch out/.nojekyll
+      - name: Publish
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: frontend/out
+          publish_branch: gh-pages
